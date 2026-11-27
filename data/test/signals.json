@@ -1,0 +1,136 @@
+[
+ {
+  "ts": "2026-11-27T14:45:55.619835-06:00",
+  "pool": "55eWHbh7MfngVqAGXWVovmbiWgM6fPZKzRqK9SLPY3Xh",
+  "token": "7uQc9amF5VkAL5NsyYmQiTU7p87aCKZirSEqkerd6i1T",
+  "name": "SpaceXCoin / SOL",
+  "price": 2.8440945150474535e-06,
+  "liq": 101481.0994,
+  "vol_h1": 1195311.90270562,
+  "score": 97,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.13,
+   "gt_score": 39.896103896103895
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$101,481 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "22m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-11-27T14:45:55.619835-06:00",
+  "pool": "7sLkAvrpDSSAkiSM4d8NG2JbxDqZzdVMGohmiV5Bntue",
+  "token": "2cZXqMAyUHZozMJXCuYapQXiWTq2vh1PHL1xRsYPU93r",
+  "name": "PVE / SOL",
+  "price": 4.242853665528058e-05,
+  "liq": 49347.4643,
+  "vol_h1": 536000.246663198,
+  "score": 76,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.97,
+   "gt_score": 13.381818181818181
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$49,347 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]

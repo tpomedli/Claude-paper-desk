@@ -1,0 +1,35 @@
+{
+ "night": "test",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "SpaceXCoin / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "PVE / SOL",
+   76,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 37,
+  "waiting": 38,
+  "rejected": 6,
+  "passed": 2
+ },
+ "reasons": {
+  "room full": 36,
+  "Top 10": 6,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 1,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}
