@@ -1,0 +1,43 @@
+name: collect
+# Scanner + Analyst every 15 min. Cron is UTC; the script only works inside 22:00-06:30 America/Chicago.
+on:
+  schedule:
+    - cron: '7,22,37,52 3-12 * * *'
+  workflow_dispatch:
+  push:
+    paths: ['desk/**', '.github/workflows/**']
+permissions:
+  contents: write
+concurrency:
+  group: desk
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: collect
+        env:
+          FORCE: ${{ github.event_name != 'schedule' && '1' || '0' }}
+          TEST: ${{ github.event_name != 'schedule' && '1' || '0' }}
+        run: python -m desk.collect
+      - name: test replay
+        if: github.event_name != 'schedule'
+        env:
+          FORCE: '1'
+          TEST: '1'
+        run: python -m desk.morning
+      - name: commit
+        run: |
+          git config user.name "claude-paper-desk"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p data reports
+          git add -A data reports
+          [ -f ledger.json ] && git add ledger.json
+          git diff --cached --quiet && exit 0
+          git commit -m "collect $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
