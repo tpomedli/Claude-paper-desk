@@ -1,0 +1,69 @@
+[
+ {
+  "ts": "2026-11-29T05:49:27.935506-06:00",
+  "pool": "6f2V3yfi4eJAxcqnnXKxMnzjc1DydGhEjMNU4gpcDEYz",
+  "token": "6xZ3zNozJfvkpjmzwyPwekZFbbzsMVxryHhyUevoeJPH",
+  "name": "XTEN / SOL",
+  "price": 7.800874618573773e-06,
+  "liq": 129555.9113,
+  "vol_h1": 2484588.7920702,
+  "score": 99,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.06,
+   "gt_score": 50.701298701298704
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "24.0%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$129,556 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "591m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]
