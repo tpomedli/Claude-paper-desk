@@ -132,5 +132,273 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-17T06:15:56.823585-06:00",
+  "pool": "Bt3f4vAoo5dKc6TgkzVBwVnTajMeyUmFsFjjRxLBhttQ",
+  "token": "DTwD25KS6uQBqQi3dXiFmtPxTWHxggALfxHfXAAE3CRq",
+  "name": "MONA / SOL",
+  "price": 0.00010674333292976156,
+  "liq": 159138.1415,
+  "vol_h1": 2458489.44296891,
+  "score": 97,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.13,
+   "gt_score": 72.20779220779221
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$159,138 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "103m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-17T06:15:56.823585-06:00",
+  "pool": "5CNH5ujGCb4zTiJ9YhQFF77UHEnGrNpbGCJCM5x9RUvZ",
+  "token": "14bnLnFZtAjcSZtji7sQWAkDPaG8ypxyffBmczo2MRkG",
+  "name": "Intismeran / SOL",
+  "price": 4.4160917352883385e-05,
+  "liq": 75298.9832,
+  "vol_h1": 935919.209922818,
+  "score": 98,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.06,
+   "gt_score": 38.44155844155844
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$75,299 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-17T06:15:56.823585-06:00",
+  "pool": "Gg3bBmeZE8i2R75rN8ZHcXKg29JBteQsDZCN9aGsBmUy",
+  "token": "4LCcutvFdCQL8o7N28hCPzJfxFVxpxmQqFDRYg17wNwa",
+  "name": "MoonCoin / SOL",
+  "price": 4.307463118488019e-05,
+  "liq": 37301.8317,
+  "vol_h1": 682750.684395969,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 42.33766233766234
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$37,302 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "17m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-17T06:15:56.823585-06:00",
+  "pool": "9LaNjTaPF2Xp846wsipnHU25pCBxsE16LHx6FczoB92n",
+  "token": "FPYFgHXfjRgFUebZEfmNpBjFXNNtxhXRM43sCxvHhp5K",
+  "name": "Any27 / SOL",
+  "price": 4.654919600206167e-05,
+  "liq": 42213.8454,
+  "vol_h1": 434823.754951408,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 37.246753246753244
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$42,214 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "21m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]

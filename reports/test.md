@@ -6,10 +6,14 @@
 
 - SpaceXCoin / SOL (score 97): no dip
 - PVE / SOL (score 76): no dip
+- MONA / SOL (score 97): no dip
+- Intismeran / SOL (score 98): no dip
+- MoonCoin / SOL (score 75): no dip
+- Any27 / SOL (score 75): no dip
 
-**Scanner** · seen 83 · killed 37 · passed 2 · rejected 6 · waiting 38
+**Scanner** · seen 171 · killed 118 · passed 6 · rejected 10 · waiting 37
 
-Kill/reject reasons: room full 36, Top 10 6, never met liquidity/volume 1
+Kill/reject reasons: room full 78, aged out 20, liquidity dropping 18, Top 10 9, never met liquidity/volume 2, score below pass 1
 
 **Since start** · 1 nights · 0 trades · 0% wins · P&L +$0.00 on $1,000
 
