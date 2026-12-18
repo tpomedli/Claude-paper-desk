@@ -1,0 +1,203 @@
+[
+ {
+  "ts": "2026-12-18T03:27:28.839707-06:00",
+  "pool": "DRRUhLuXNA17n2tqTSGZETXuHwX8sxjtdSBQmD4AbU6D",
+  "token": "ZBeU8aubtPCgCPBxt31LiwfgboFdtpsBN7PKGwJpump",
+  "name": "GTFS / SOL",
+  "price": 0.4402154497197456,
+  "liq": 161833.1115,
+  "vol_h1": 11649693.925529,
+  "score": 78,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.12,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 76.36363636363636
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "0.7%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$161,833 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "19m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-18T03:27:28.839707-06:00",
+  "pool": "7tehSEHfe1GPFhsu5ESiohyqh4u4FnWgSPKEVkBbijio",
+  "token": "1CMQtM76ZLiSGb83it5rBh6pnEkUkC4qsG9ixUh3p31",
+  "name": "PEERSWAP / SOL",
+  "price": 4.074799639542972e-05,
+  "liq": 70982.0609,
+  "vol_h1": 1198904.8717209,
+  "score": 99,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.02,
+   "gt_score": 58.44155844155844
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$70,982 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "15m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-18T03:27:28.839707-06:00",
+  "pool": "2ckze4xZHosUWKj1WfgWqEfpp5xRQk4gnCgoR8Zr5TkL",
+  "token": "D45bKL1DKFY4Lvahy1jNV6hzzLwwPH2jGVcn1bTa4UaC",
+  "name": "RAGEBAIT / SOL",
+  "price": 0.00011092670236386724,
+  "liq": 22389.3532,
+  "vol_h1": 409896.061217273,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 42.02503246753246
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$22,389 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "40m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]
