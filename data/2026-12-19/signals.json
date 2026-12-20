@@ -1,0 +1,69 @@
+[
+ {
+  "ts": "2026-12-20T03:14:44.952015-06:00",
+  "pool": "9zoVAD2VMvhDnC6Mn7k7w3tLorYpXwMms3vixQcwMz6P",
+  "token": "CkCnwarbKcXsHPxDPVmmCpJmEfZ7ruX4edU1cLfkD39Q",
+  "name": "USFF / SOL",
+  "price": 0.0002101847487780355,
+  "liq": 74941.8302,
+  "vol_h1": 1520212.35001734,
+  "score": 97,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.13,
+   "gt_score": 45.09090909090909
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$74,942 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "23m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]
