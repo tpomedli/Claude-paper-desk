@@ -1,0 +1,69 @@
+[
+ {
+  "ts": "2026-12-27T04:06:17.249092-06:00",
+  "pool": "GCxLirMqU8M478RhXH6ptQ9vLB7oGmzG8CGymHzgFzG2",
+  "token": "8454jxExsRzR71AD7fEioJkWGaQfeXWGy163GMs8XrMs",
+  "name": "U.S.CUBA / SOL",
+  "price": 6.496859566567174e-05,
+  "liq": 108388.403,
+  "vol_h1": 4421938.68082459,
+  "score": 98,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.09,
+   "gt_score": 49.45454545454545
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$108,388 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "40m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]
