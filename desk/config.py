@@ -5,6 +5,9 @@ TZ = "America/Chicago"
 NIGHT_START = "22:00"
 NIGHT_END = "06:30"
 LAST_BUY = "05:30"
+REPORT_AT = "06:05"          # scans stop and the report is written
+SCAN_EVERY_MIN = 15
+START_EARLY_H = 3            # a job that starts this close to NIGHT_START waits for it
 
 START_CASH = 1000.0          # paper_cash
 FEE_PCT = 1.0                # per side, FOMO fee estimate

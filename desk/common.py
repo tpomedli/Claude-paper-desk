@@ -14,7 +14,8 @@ _last = [0.0]
 CALLS = [0]
 
 
-def gt(path, params=None, tries=4):
+def gt(path, params=None, tries=4, strict=False):
+    """strict: raise when the data could not be fetched, instead of returning None (404 is still None)."""
     url = BASE + path + ("?" + urllib.parse.urlencode(params) if params else "")
     for i in range(tries):
         wait = 2.2 - (time.time() - _last[0])
@@ -34,10 +35,12 @@ def gt(path, params=None, tries=4):
                 time.sleep(10 * (i + 1))
                 continue
             print("http", e.code, url)
-            return None
+            break
         except Exception as e:  # network blip
             print("net", type(e).__name__, url)
             time.sleep(5 * (i + 1))
+    if strict:
+        raise RuntimeError(f"no answer from GeckoTerminal: {url}")
     return None
 
 

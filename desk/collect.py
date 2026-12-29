@@ -1,4 +1,4 @@
-"""Scanner + Analyst. Runs every 15 min overnight (GitHub Actions).
+"""Scanner + Analyst. Run every 15 min overnight by desk.night.
 Finds new Solana pools on GeckoTerminal, keeps a waiting room, audits the ones that are old enough,
 and writes PAPER buy signals with the data as it stood at that moment (no look-ahead)."""
 from . import config as C

@@ -1,16 +1,18 @@
-"""Executor + Brain + Risk replay. Runs once at ~6am CT (GitHub Actions).
-Takes last night's signals, pulls 1-minute candles from GeckoTerminal, and plays the desk's
+"""Executor + Brain + Risk replay. Runs at ~6:05am CT, or later: it replays every finished night that
+has no report yet, oldest first. Takes the night's signals, pulls 1-minute candles from GeckoTerminal, and plays the desk's
 dip entry, sizing and exit rules minute by minute. Writes reports/<night>.md/.json and ledger.json."""
+import os, re
 from datetime import datetime, timedelta, timezone
 from . import config as C
-from .common import gt, now, night_key, night_bounds, parse_ts, load, save, path, TZ, FORCE, TEST, CALLS
+from .common import gt, now, night_bounds, parse_ts, load, save, path, hm, ROOT, TZ, TEST, CALLS
 
 COST = (C.FEE_PCT + C.SLIPPAGE_PCT) / 100
 
 
-def candles(pool):
+def candles(pool, end):
     r = gt(f"/networks/solana/pools/{pool}/ohlcv/minute",
-           {"aggregate": 1, "limit": 1000, "currency": "usd", "token": "base"})
+           {"aggregate": 1, "limit": 1000, "currency": "usd", "token": "base",
+            "before_timestamp": int(end.timestamp())}, strict=True)
     rows = (((r or {}).get("data") or {}).get("attributes") or {}).get("ohlcv_list") or []
     return sorted([(int(x[0]), float(x[1]), float(x[2]), float(x[3]), float(x[4])) for x in rows])
 
@@ -193,42 +195,54 @@ def report(key, trades, skipped, room, ledger, start_cash):
                           "trades": len(allt), "pnl": tot, "bands": bands}}
 
 
-def main():
-    t = now()
-    if not FORCE and t.hour != 6:
-        print("not 6am CT", t); return
-    key = "test" if TEST else night_key(t - timedelta(hours=12))
-    out = f"reports/{key}.json"
-    if not FORCE and load(out, None):
-        print("already reported", key); return
+def pending(t, done):
+    """Finished nights with scan data and no ledger entry, oldest first."""
+    out = []
+    for key in sorted(os.listdir(os.path.join(ROOT, "data"))):
+        if not re.fullmatch(r"\d{4}-\d\d-\d\d", key) or key in done:
+            continue
+        ready = datetime.combine(datetime.fromisoformat(key).date() + timedelta(days=1), hm(C.REPORT_AT), TZ)
+        if t >= ready:
+            out.append(key)
+    return out
+
+
+def replay(key, ledger, end, last_buy):
     signals = load(f"data/{key}/signals.json", [])
     room = load(f"data/{key}/room.json", {})
-    lpath = "data/test/ledger.json" if TEST else "ledger.json"
-    fresh = {"start_cash": C.START_CASH, "cash": C.START_CASH, "trades": [], "nights": []}
-    ledger = fresh if TEST else load(lpath, fresh)
-    if key in ledger["nights"] and not TEST:
-        print("night already in ledger", key); return
-    if TEST:
-        end, last_buy = t, t
-    else:
-        _, end, last_buy = night_bounds(key)
-        end = min(t, end)
-    series = {s["pool"]: candles(s["pool"]) for s in signals}
+    series = {s["pool"]: candles(s["pool"], end) for s in signals}
     start_cash = ledger["cash"]
     trades, skipped = simulate(signals, series, start_cash, int(last_buy.timestamp()), int(end.timestamp()))
     ledger["cash"] = round(start_cash + sum(x["pnl"] for x in trades), 2)
     ledger["trades"] += trades
     ledger["nights"].append(key)
-    md, js = report(key, trades, skipped, room, ledger, start_cash)
-    save(lpath, ledger)
-    save(out, js)
-    with open(path(f"reports/{key}.md"), "w") as f:
-        f.write(md)
-    if not TEST:
-        save("reports/latest.json", js)
-        with open(path("reports/latest.md"), "w") as f:
+    return report(key, trades, skipped, room, ledger, start_cash)
+
+
+def main():
+    t = now()
+    fresh = {"start_cash": C.START_CASH, "cash": C.START_CASH, "trades": [], "nights": []}
+    if TEST:
+        md, js = replay("test", fresh, t, t)
+        save("data/test/ledger.json", fresh)
+        save("reports/test.json", js)
+        with open(path("reports/test.md"), "w") as f:
             f.write(md)
-    print(md, "\ncalls", CALLS[0])
+        print(md, "\ncalls", CALLS[0])
+        return
+    ledger = load("ledger.json", fresh)
+    todo = pending(t, set(ledger["nights"]))
+    print("nights to report:", todo or "none")
+    for key in todo:
+        _, end, last_buy = night_bounds(key)
+        md, js = replay(key, ledger, min(t, end), last_buy)   # raises if prices can't be fetched: retried next run
+        save(f"reports/{key}.json", js)
+        save("reports/latest.json", js)
+        for name in (key, "latest"):
+            with open(path(f"reports/{name}.md"), "w") as f:
+                f.write(md)
+        save("ledger.json", ledger)
+        print(md, "\ncalls", CALLS[0])
 
 
 if __name__ == "__main__":

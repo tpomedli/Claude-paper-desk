@@ -1,43 +1,64 @@
 name: collect
-# Scanner + Analyst every hour. Cron is UTC; the script only works inside 22:00-06:30 America/Chicago.
+# Overnight job. GitHub delays and skips scheduled runs, so this tries every hour; the first start that lands
+# near or inside 22:00-06:05 America/Chicago stays on for the whole night (see desk/night.py).
 on:
   schedule:
-    - cron: '7 3-12 * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: night = real run, test = scan now and replay into data/test
+        type: choice
+        options: [night, test]
+        default: night
   push:
+    branches: [main]
     paths: ['desk/**', '.github/workflows/**']
 permissions:
   contents: write
+  actions: write   # lets a night job start the next one before its 6-hour limit
 concurrency:
-  group: desk
+  group: ${{ (github.event_name == 'push' || inputs.mode == 'test') && 'desk-test' || 'desk-night' }}
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 355
+    env:
+      IS_TEST: ${{ (github.event_name == 'push' || inputs.mode == 'test') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: collect
-        env:
-          FORCE: ${{ github.event_name != 'schedule' && '1' || '0' }}
-          TEST: ${{ github.event_name != 'schedule' && '1' || '0' }}
-        run: python -m desk.collect
-      - name: test replay
-        if: github.event_name != 'schedule'
-        env:
-          FORCE: '1'
-          TEST: '1'
-        run: python -m desk.morning
-      - name: commit
+      - name: git identity
         run: |
           git config user.name "claude-paper-desk"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p data reports
-          git add -A data reports
-          [ -f ledger.json ] && git add ledger.json
+      - name: night
+        id: night
+        if: env.IS_TEST == '0'
+        run: python -u -m desk.night
+      - name: hand over to the next job
+        if: steps.night.outputs.handoff == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref main -f mode=night
+      - name: test
+        if: env.IS_TEST == '1'
+        env:
+          FORCE: '1'
+          TEST: '1'
+        run: |
+          python -m tests.test_sim
+          python -m tests.test_night
+          python -m desk.collect
+          python -m desk.morning
+          git add -A data/test reports/test.md reports/test.json
           git diff --cached --quiet && exit 0
-          git commit -m "collect $(date -u +%FT%TZ)"
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          git commit -q -m "test $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
