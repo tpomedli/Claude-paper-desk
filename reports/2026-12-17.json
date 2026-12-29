@@ -1,0 +1,39 @@
+{
+ "night": "2026-12-17",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "GTFS / SOL",
+   78,
+   "no dip"
+  ],
+  [
+   "PEERSWAP / SOL",
+   99,
+   "no dip"
+  ],
+  [
+   "RAGEBAIT / SOL",
+   75,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 34,
+  "waiting": 33,
+  "passed": 3,
+  "rejected": 5
+ },
+ "reasons": {
+  "room full": 34,
+  "Top 10": 5
+ },
+ "since_start": {
+  "nights": 3,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}

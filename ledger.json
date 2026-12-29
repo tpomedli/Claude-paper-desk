@@ -1,0 +1,72 @@
+{
+ "start_cash": 1000.0,
+ "cash": 972.93,
+ "trades": [
+  {
+   "name": "202\u2076\u2087 / SOL",
+   "pool": "5YgFv55U637rLttjWmN8jHqc6qah3bKNDvt3d3kWHFQr",
+   "token": "FBMvkU7UoiEg3EzD2st6rqge5GR4Eu9fvxn9Tpgig1gs",
+   "score": 75,
+   "signal": "2026-12-23T03:50:20.777564-06:00",
+   "entry_ts": 1798019700,
+   "entry": 0.00010021384260651769,
+   "usd_in": 33.33,
+   "cap": "none",
+   "exit_ts": 1798019940,
+   "exits": [
+    [
+     "3:59am",
+     1.0,
+     7.516038195488827e-05,
+     "stop -25%"
+    ]
+   ],
+   "reason": "stop -25%",
+   "pnl": -9.08,
+   "pct": -27.2,
+   "open": false,
+   "mins": 4
+  },
+  {
+   "name": "QUANT / SOL",
+   "pool": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+   "token": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+   "score": 100,
+   "signal": "2026-12-29T04:46:47.927482-06:00",
+   "entry_ts": 1798541220,
+   "entry": 0.0005234353964115113,
+   "usd_in": 66.06,
+   "cap": "none",
+   "exit_ts": 1798542480,
+   "exits": [
+    [
+     "5:08am",
+     1.0,
+     0.0003925765473086335,
+     "stop -25%"
+    ]
+   ],
+   "reason": "stop -25%",
+   "pnl": -17.99,
+   "pct": -27.2,
+   "open": false,
+   "mins": 21
+  }
+ ],
+ "nights": [
+  "2026-11-27",
+  "2026-11-28",
+  "2026-12-17",
+  "2026-12-18",
+  "2026-12-19",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25",
+  "2026-12-26",
+  "2026-12-27",
+  "2026-12-28"
+ ]
+}

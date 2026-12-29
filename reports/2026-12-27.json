@@ -1,0 +1,65 @@
+{
+ "night": "2026-12-27",
+ "pnl": 0,
+ "cash": 990.92,
+ "trades": [],
+ "skipped": [
+  [
+   "Hedwig / SOL",
+   86,
+   "no dip"
+  ],
+  [
+   "CATCASH / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "US.CUBA / SOL",
+   98,
+   "no dip"
+  ],
+  [
+   "GTFS / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "WARHOL / SOL",
+   92,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 48,
+  "waiting": 40,
+  "passed": 7,
+  "rejected": 1
+ },
+ "reasons": {
+  "room full": 48,
+  "Top 10": 1
+ },
+ "since_start": {
+  "nights": 13,
+  "trades": 1,
+  "pnl": -9.08,
+  "bands": {
+   "70-79": {
+    "n": 1,
+    "wins": 0,
+    "pnl": -9.08
+   }
+  }
+ }
+}

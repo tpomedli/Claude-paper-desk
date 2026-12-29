@@ -1,0 +1,29 @@
+{
+ "night": "2026-12-19",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "USFF / SOL",
+   97,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 29,
+  "waiting": 40,
+  "rejected": 7,
+  "passed": 1
+ },
+ "reasons": {
+  "room full": 29,
+  "Top 10": 7
+ },
+ "since_start": {
+  "nights": 5,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}

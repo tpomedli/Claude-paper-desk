@@ -1,0 +1,40 @@
+{
+ "night": "2026-12-18",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "\u6881\u6770\u8d22 / SOL",
+   92,
+   "no dip"
+  ],
+  [
+   "Declaude / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "coal / SOL",
+   75,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 40,
+  "waiting": 42,
+  "rejected": 5,
+  "passed": 3
+ },
+ "reasons": {
+  "room full": 39,
+  "Top 10": 5,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 4,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}

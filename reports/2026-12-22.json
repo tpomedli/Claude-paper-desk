@@ -1,0 +1,73 @@
+{
+ "night": "2026-12-22",
+ "pnl": -9.08,
+ "cash": 990.92,
+ "trades": [
+  {
+   "name": "202\u2076\u2087 / SOL",
+   "pool": "5YgFv55U637rLttjWmN8jHqc6qah3bKNDvt3d3kWHFQr",
+   "token": "FBMvkU7UoiEg3EzD2st6rqge5GR4Eu9fvxn9Tpgig1gs",
+   "score": 75,
+   "signal": "2026-12-23T03:50:20.777564-06:00",
+   "entry_ts": 1798019700,
+   "entry": 0.00010021384260651769,
+   "usd_in": 33.33,
+   "cap": "none",
+   "exit_ts": 1798019940,
+   "exits": [
+    [
+     "3:59am",
+     1.0,
+     7.516038195488827e-05,
+     "stop -25%"
+    ]
+   ],
+   "reason": "stop -25%",
+   "pnl": -9.08,
+   "pct": -27.2,
+   "open": false,
+   "mins": 4
+  }
+ ],
+ "skipped": [
+  [
+   "DI / SOL",
+   75,
+   "crash -98%"
+  ],
+  [
+   "202\u2076\u2087 / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "GABEISM / SOL",
+   94,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 25,
+  "waiting": 47,
+  "passed": 4,
+  "rejected": 4
+ },
+ "reasons": {
+  "room full": 24,
+  "Top 10": 2,
+  "score below pass": 2,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 8,
+  "trades": 1,
+  "pnl": -9.08,
+  "bands": {
+   "70-79": {
+    "n": 1,
+    "wins": 0,
+    "pnl": -9.08
+   }
+  }
+ }
+}

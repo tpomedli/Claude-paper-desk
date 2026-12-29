@@ -1,0 +1,31 @@
+{
+ "night": "2026-12-21",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "\u7f8e\u7ef5\u7ef5 / SOL",
+   98,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 35,
+  "waiting": 38,
+  "rejected": 7,
+  "passed": 1
+ },
+ "reasons": {
+  "room full": 34,
+  "Top 10": 6,
+  "score below pass": 1,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 7,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "night": "2026-12-20",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [],
+ "scanner": {
+  "killed": 26,
+  "waiting": 47,
+  "rejected": 8
+ },
+ "reasons": {
+  "room full": 26,
+  "score below pass": 3,
+  "Top 10": 5
+ },
+ "since_start": {
+  "nights": 6,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}

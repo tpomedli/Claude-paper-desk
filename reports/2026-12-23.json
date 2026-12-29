@@ -1,0 +1,66 @@
+{
+ "night": "2026-12-23",
+ "pnl": 0,
+ "cash": 990.92,
+ "trades": [],
+ "skipped": [
+  [
+   "USFF / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "242526 / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   77,
+   "no dip"
+  ],
+  [
+   "SOLC / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "FSTC / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "ZECT / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "Wifmas / SOL",
+   97,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 32,
+  "waiting": 39,
+  "passed": 7,
+  "rejected": 1
+ },
+ "reasons": {
+  "room full": 31,
+  "Top 10": 1,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 9,
+  "trades": 1,
+  "pnl": -9.08,
+  "bands": {
+   "70-79": {
+    "n": 1,
+    "wins": 0,
+    "pnl": -9.08
+   }
+  }
+ }
+}

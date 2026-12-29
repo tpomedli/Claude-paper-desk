@@ -1,0 +1,30 @@
+{
+ "night": "2026-11-28",
+ "pnl": 0,
+ "cash": 1000.0,
+ "trades": [],
+ "skipped": [
+  [
+   "XTEN / SOL",
+   99,
+   "no dip"
+  ]
+ ],
+ "scanner": {
+  "killed": 24,
+  "waiting": 47,
+  "rejected": 7,
+  "passed": 1
+ },
+ "reasons": {
+  "room full": 23,
+  "Top 10": 7,
+  "never met liquidity/volume": 1
+ },
+ "since_start": {
+  "nights": 2,
+  "trades": 0,
+  "pnl": 0,
+  "bands": {}
+ }
+}
