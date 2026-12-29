@@ -22,7 +22,7 @@
   [
    "Intismeran / SOL",
    98,
-   "no dip"
+   "crash -100%"
   ],
   [
    "MoonCoin / SOL",
@@ -33,20 +33,60 @@
    "Any27 / SOL",
    75,
    "no dip"
+  ],
+  [
+   "UGR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "NASA / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "CATCASH / SOL",
+   98,
+   "no dip"
+  ],
+  [
+   "Anthropig / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "Che / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "ANTHROPIG / SOL",
+   75,
+   "crash -67%"
   ]
  ],
  "scanner": {
-  "killed": 118,
+  "killed": 175,
   "rejected": 10,
-  "passed": 6,
-  "waiting": 37
+  "passed": 14,
+  "waiting": 35
  },
  "reasons": {
-  "room full": 78,
-  "liquidity dropping": 18,
-  "aged out": 20,
+  "room full": 97,
+  "liquidity dropping": 34,
+  "aged out": 41,
   "Top 10": 9,
-  "never met liquidity/volume": 2,
+  "never met liquidity/volume": 3,
   "score below pass": 1
  },
  "since_start": {
