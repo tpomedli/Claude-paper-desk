@@ -2477,5 +2477,206 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-29T23:30:00.055820-06:00",
+  "pool": "BZjqjy4otEvAmv1YMzTGk3q6GGay5QZGYxm31zB3kVGm",
+  "token": "FC7ENp7LEXDbTMRtq9BRc7oH9oBuCJb511DYKr9p5kRa",
+  "name": "SPEEDRUN / SOL",
+  "price": 2.6004092632303294e-05,
+  "liq": 22881.8399,
+  "vol_h1": 242443.858545194,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 39.35584415584415
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$22,882 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-29T23:30:00.055820-06:00",
+  "pool": "8N6piTNujRDrant4UTbeisuG5J97N2e1x8VgtQAfKDug",
+  "token": "4AyNc4vxrV9ZeHq5z7sq3iSV2DULdB9yHDqttwW88ohi",
+  "name": "AINN / SOL",
+  "price": 0.00011808607592514999,
+  "liq": 18330.083,
+  "vol_h1": 200308.147441128,
+  "score": 88,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.46,
+   "gt_score": 35.199999999999996
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$18,330 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-29T23:30:00.055820-06:00",
+  "pool": "EQFvJHtrRzkCVQxCJxkYniUCazN1TUthbnzZPjJRPaZ6",
+  "token": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
+  "name": "QUINNIE / SOL",
+  "price": 0.00017734837686835052,
+  "liq": 27693.9575,
+  "vol_h1": 39626.3392909245,
+  "score": 97,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.12,
+   "gt_score": 41.35064935064935
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$27,694 (-7% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "298m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
