@@ -10517,5 +10517,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-30T05:30:14.249494-06:00",
+  "pool": "8yqcqNJaChTS462vVEC7EtxBA61TYp7JdkeCbgt7e6xS",
+  "token": "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump",
+  "name": "UGR / SOL",
+  "price": 1.1758374794332915,
+  "liq": 651181.6738,
+  "vol_h1": 1292218.96032503,
+  "score": 79,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.15,
+   "flush": 1.0,
+   "chase": 0.01,
+   "gt_score": 41.766233766233775
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "5.0%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$651,182 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "204m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-30T05:30:14.249494-06:00",
+  "pool": "2EPwMFa4ctAmmX6JxMW2j8jnicoNR6uJxaHCQYjqq4qU",
+  "token": "6QpsC6TMSsvEgPJDdAMoDQ6NNELeNjK8tYTRBhqp7XkH",
+  "name": "Communism / SOL",
+  "price": 6.065715899692623e-05,
+  "liq": 102164.2021,
+  "vol_h1": 393123.151924074,
+  "score": 95,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.2,
+   "gt_score": 39.56363636363636
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$102,164 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "16m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
