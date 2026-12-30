@@ -3951,5 +3951,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-30T00:45:00.055532-06:00",
+  "pool": "4TxonVdj4SB9iev6PxiMW4zd6eWG5b8hBCLBsQ5s1mjq",
+  "token": "814NjmvRR8mUTACNRm6w3eTZga2nhgmQ3VTV8UMwEgdr",
+  "name": "DONATING / SOL",
+  "price": 2.432021790772907e-05,
+  "liq": 24745.9924,
+  "vol_h1": 254114.166672,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 10.057142857142859
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$24,746 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "16m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-30T00:45:00.055532-06:00",
+  "pool": "9Yndf9i7cNuTwjFwvdkTQPuGERTwUhAzHwbEzg65q3nd",
+  "token": "CjJrCVJBBhxUReBfpDRBFMGADyvzY2kEAKLAWys3MF9y",
+  "name": "22M / SOL",
+  "price": 8.882584333508146e-05,
+  "liq": 20375.4517,
+  "vol_h1": 194694.260827031,
+  "score": 77,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.91,
+   "gt_score": 31.044155844155846
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$20,375 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "19m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
