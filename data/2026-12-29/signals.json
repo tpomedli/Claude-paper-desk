@@ -4085,5 +4085,273 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-30T01:00:00.055394-06:00",
+  "pool": "43PJ85BX4wEZ9PkZYPZYkXytrbp3DwfmPX4Yv3xHGzHB",
+  "token": "CcW311LsNU381hPcdW5jVf5EQGc1UqdsUSp49SGukXLM",
+  "name": "Stellar / USDC",
+  "price": 0.11013552008268966,
+  "liq": 1642014317.2258,
+  "vol_h1": 2473622.21014817,
+  "score": 76,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.03,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 32.20779220779221
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$1,642,014,317 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "18m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-30T01:00:00.055394-06:00",
+  "pool": "2v9rUiTcL1yX1EDp7ezeML6C6A9ARukTnqFsuxpRECM3",
+  "token": "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
+  "name": "GTFS / SOL",
+  "price": 0.028135690724816236,
+  "liq": 1459996.9687,
+  "vol_h1": 377518.599159191,
+  "score": 87,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.5,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 62.54545454545455
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "1.4%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$1,459,997 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-30T01:00:00.055394-06:00",
+  "pool": "47HM6XKfvD72KXR5zg3PNSPYd4iZAVLxFHLGVfbRXFhA",
+  "token": "853RTwwJkGwSmyjX9g9D5aam7cwRvFPtsQ4c7y4DKHMH",
+  "name": "DGNN / SOL",
+  "price": 8.081778075940619e-05,
+  "liq": 18996.2292,
+  "vol_h1": 232721.38689999,
+  "score": 86,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.57,
+   "gt_score": 39.35584415584415
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$18,996 (-1% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "21m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-30T01:00:00.055394-06:00",
+  "pool": "41eN5LATZ4oRQUnW6M6zFvWMeqayEpAab5wxujdj8fKq",
+  "token": "GNU8tREhxbcdj2nVmZq6YbNMNKFqJMEz1TQdCs6FiVqG",
+  "name": "\u6708\u7403\u94fe / SOL",
+  "price": 2.0989956140808362e-05,
+  "liq": 21222.3721,
+  "vol_h1": 142413.881306822,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 38.31688311688312
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$21,222 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "26m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
