@@ -1,6 +1,6 @@
 {
  "start_cash": 1000.0,
- "cash": 972.93,
+ "cash": 1095.62,
  "trades": [
   {
    "name": "202\u2076\u2087 / SOL",
@@ -51,6 +51,143 @@
    "pct": -27.2,
    "open": false,
    "mins": 21
+  },
+  {
+   "name": "100M / SOL",
+   "pool": "9ViG1vDG78HQ6zK4wEbcbjGTmimE3kTWSnCHSDeFbnmZ",
+   "token": "3ejhJbL5ZhcfGhR4y9iLkmsSgCx9vLwUPMKgqVVqx37w",
+   "score": 81,
+   "signal": "2026-12-29T22:00:00.059499-06:00",
+   "entry_ts": 1798603380,
+   "entry": 8.237600846423491e-05,
+   "usd_in": 64.86,
+   "cap": "none",
+   "exit_ts": 1798603560,
+   "exits": [
+    [
+     "10:06pm",
+     1.0,
+     0.0001088738085331207,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 18.31,
+   "pct": 28.2,
+   "open": true,
+   "mins": 3
+  },
+  {
+   "name": "CHEMO / SOL",
+   "pool": "F7U5gX4NB18aCV3A71AtoHMa7HyxzNZuSXtEJkFR6Lvs",
+   "token": "FyLEQNEpjmkTiKhjkyBPAfhQ6yewVCAsrw63tg6WNiwm",
+   "score": 75,
+   "signal": "2026-12-29T22:15:00.056415-06:00",
+   "entry_ts": 1798604340,
+   "entry": 2.333949351780303e-05,
+   "usd_in": 33.04,
+   "cap": "none",
+   "exit_ts": 1798604640,
+   "exits": [
+    [
+     "10:24pm",
+     1.0,
+     2.5751703855291814e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 2.33,
+   "pct": 7.0,
+   "open": true,
+   "mins": 5
+  },
+  {
+   "name": "7M / SOL",
+   "pool": "GwYHfUxdP69fJdbqdtnUAMyRUV8WDoA26nvnBNcvnUt",
+   "token": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
+   "score": 75,
+   "signal": "2026-12-29T22:45:00.054427-06:00",
+   "entry_ts": 1798605960,
+   "entry": 0.00011162686242898,
+   "usd_in": 33.12,
+   "cap": "none",
+   "exit_ts": 1798608840,
+   "exits": [
+    [
+     "11:22pm",
+     0.5,
+     0.00022325372485796,
+     "take profit 2x"
+    ],
+    [
+     "11:34pm",
+     0.5,
+     0.00014152506473849797,
+     "trail"
+    ]
+   ],
+   "reason": "trail",
+   "pnl": 19.38,
+   "pct": 58.5,
+   "open": false,
+   "mins": 48
+  },
+  {
+   "name": "Max / SOL",
+   "pool": "8wMsEEcnu9aJY5QK1cS9NrtPmumUUu5fYtxV3f79okvq",
+   "token": "FRfoc6bH3fLACFf5LBCyCYFTx4rCnUiK791YJf1uK2Rf",
+   "score": 87,
+   "signal": "2026-12-29T23:15:00.055508-06:00",
+   "entry_ts": 1798607940,
+   "entry": 1.3819280536112597e-05,
+   "usd_in": 64.03,
+   "cap": "none",
+   "exit_ts": 1798609320,
+   "exits": [
+    [
+     "11:42pm",
+     1.0,
+     1.8388577301327396e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 18.63,
+   "pct": 29.1,
+   "open": true,
+   "mins": 23
+  },
+  {
+   "name": "AINN / SOL",
+   "pool": "8N6piTNujRDrant4UTbeisuG5J97N2e1x8VgtQAfKDug",
+   "token": "4AyNc4vxrV9ZeHq5z7sq3iSV2DULdB9yHDqttwW88ohi",
+   "score": 88,
+   "signal": "2026-12-29T23:30:00.055820-06:00",
+   "entry_ts": 1798608900,
+   "entry": 0.00011616680225848863,
+   "usd_in": 63.26,
+   "cap": "none",
+   "exit_ts": 1798610520,
+   "exits": [
+    [
+     "11:42pm",
+     0.5,
+     0.00023233360451697726,
+     "take profit 2x"
+    ],
+    [
+     "12:02am",
+     0.5,
+     0.0002495661735926242,
+     "trail"
+    ]
+   ],
+   "reason": "trail",
+   "pnl": 64.04,
+   "pct": 101.2,
+   "open": false,
+   "mins": 27
   }
  ],
  "nights": [
@@ -67,6 +204,7 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ]
 }

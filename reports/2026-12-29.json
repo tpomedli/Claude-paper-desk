@@ -1,0 +1,957 @@
+{
+ "night": "2026-12-29",
+ "pnl": 122.69,
+ "cash": 1095.62,
+ "trades": [
+  {
+   "name": "100M / SOL",
+   "pool": "9ViG1vDG78HQ6zK4wEbcbjGTmimE3kTWSnCHSDeFbnmZ",
+   "token": "3ejhJbL5ZhcfGhR4y9iLkmsSgCx9vLwUPMKgqVVqx37w",
+   "score": 81,
+   "signal": "2026-12-29T22:00:00.059499-06:00",
+   "entry_ts": 1798603380,
+   "entry": 8.237600846423491e-05,
+   "usd_in": 64.86,
+   "cap": "none",
+   "exit_ts": 1798603560,
+   "exits": [
+    [
+     "10:06pm",
+     1.0,
+     0.0001088738085331207,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 18.31,
+   "pct": 28.2,
+   "open": true,
+   "mins": 3
+  },
+  {
+   "name": "CHEMO / SOL",
+   "pool": "F7U5gX4NB18aCV3A71AtoHMa7HyxzNZuSXtEJkFR6Lvs",
+   "token": "FyLEQNEpjmkTiKhjkyBPAfhQ6yewVCAsrw63tg6WNiwm",
+   "score": 75,
+   "signal": "2026-12-29T22:15:00.056415-06:00",
+   "entry_ts": 1798604340,
+   "entry": 2.333949351780303e-05,
+   "usd_in": 33.04,
+   "cap": "none",
+   "exit_ts": 1798604640,
+   "exits": [
+    [
+     "10:24pm",
+     1.0,
+     2.5751703855291814e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 2.33,
+   "pct": 7.0,
+   "open": true,
+   "mins": 5
+  },
+  {
+   "name": "7M / SOL",
+   "pool": "GwYHfUxdP69fJdbqdtnUAMyRUV8WDoA26nvnBNcvnUt",
+   "token": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
+   "score": 75,
+   "signal": "2026-12-29T22:45:00.054427-06:00",
+   "entry_ts": 1798605960,
+   "entry": 0.00011162686242898,
+   "usd_in": 33.12,
+   "cap": "none",
+   "exit_ts": 1798608840,
+   "exits": [
+    [
+     "11:22pm",
+     0.5,
+     0.00022325372485796,
+     "take profit 2x"
+    ],
+    [
+     "11:34pm",
+     0.5,
+     0.00014152506473849797,
+     "trail"
+    ]
+   ],
+   "reason": "trail",
+   "pnl": 19.38,
+   "pct": 58.5,
+   "open": false,
+   "mins": 48
+  },
+  {
+   "name": "Max / SOL",
+   "pool": "8wMsEEcnu9aJY5QK1cS9NrtPmumUUu5fYtxV3f79okvq",
+   "token": "FRfoc6bH3fLACFf5LBCyCYFTx4rCnUiK791YJf1uK2Rf",
+   "score": 87,
+   "signal": "2026-12-29T23:15:00.055508-06:00",
+   "entry_ts": 1798607940,
+   "entry": 1.3819280536112597e-05,
+   "usd_in": 64.03,
+   "cap": "none",
+   "exit_ts": 1798609320,
+   "exits": [
+    [
+     "11:42pm",
+     1.0,
+     1.8388577301327396e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 18.63,
+   "pct": 29.1,
+   "open": true,
+   "mins": 23
+  },
+  {
+   "name": "AINN / SOL",
+   "pool": "8N6piTNujRDrant4UTbeisuG5J97N2e1x8VgtQAfKDug",
+   "token": "4AyNc4vxrV9ZeHq5z7sq3iSV2DULdB9yHDqttwW88ohi",
+   "score": 88,
+   "signal": "2026-12-29T23:30:00.055820-06:00",
+   "entry_ts": 1798608900,
+   "entry": 0.00011616680225848863,
+   "usd_in": 63.26,
+   "cap": "none",
+   "exit_ts": 1798610520,
+   "exits": [
+    [
+     "11:42pm",
+     0.5,
+     0.00023233360451697726,
+     "take profit 2x"
+    ],
+    [
+     "12:02am",
+     0.5,
+     0.0002495661735926242,
+     "trail"
+    ]
+   ],
+   "reason": "trail",
+   "pnl": 64.04,
+   "pct": 101.2,
+   "open": false,
+   "mins": 27
+  }
+ ],
+ "skipped": [
+  [
+   "FCR / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "Bad Friend / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "QUANT / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "PS3 / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "Transforme / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "Dittmann / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "YANG / SOL",
+   99,
+   "no dip"
+  ],
+  [
+   "100M / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "Dittmann / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "Max / SOL",
+   88,
+   "no dip"
+  ],
+  [
+   "EA / SOL",
+   83,
+   "no dip"
+  ],
+  [
+   "SLING / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "7M / SOL",
+   83,
+   "no dip"
+  ],
+  [
+   "\u91cf\u5b50\u7334 / SOL",
+   75,
+   "crash -46%"
+  ],
+  [
+   "MAT / SOL",
+   74,
+   "no dip"
+  ],
+  [
+   "NEX Ai / SOL",
+   83,
+   "no dip"
+  ],
+  [
+   "7M / SOL",
+   83,
+   "crash -100%"
+  ],
+  [
+   "UGR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "AINN / SOL",
+   88,
+   "no dip"
+  ],
+  [
+   "AINN / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "AINN / SOL",
+   75,
+   "ran before the click"
+  ],
+  [
+   "AINN / SOL",
+   90,
+   "no dip"
+  ],
+  [
+   "7M / SOL",
+   75,
+   "crash -100%"
+  ],
+  [
+   "USOV / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "GTFS / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "100M / SOL",
+   85,
+   "crash -94%"
+  ],
+  [
+   "DRIPNODE / SOL",
+   76,
+   "ran before the click"
+  ],
+  [
+   "CLAUDIA / SOL",
+   86,
+   "crash -100%"
+  ],
+  [
+   "Claudinator / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   75,
+   "crash -85%"
+  ],
+  [
+   "SPEEDRUN / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "QUINNIE / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "AINN / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "CUBA / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "LIVEGUY / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "GS26 / SOL",
+   99,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   77,
+   "no dip"
+  ],
+  [
+   "CUBA / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "Hovericius / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "GTFS / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "NOCAP / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "SHOU / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "TU / SOL",
+   79,
+   "crash -100%"
+  ],
+  [
+   "AINN / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "2027 / SOL",
+   83,
+   "crash -99%"
+  ],
+  [
+   "DONATING / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "Stellar / USDC",
+   76,
+   "no dip"
+  ],
+  [
+   "GTFS / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "DGNN / SOL",
+   86,
+   "no dip"
+  ],
+  [
+   "\u6708\u7403\u94fe / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "KTF / SOL",
+   84,
+   "no dip"
+  ],
+  [
+   "STF / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "YAIR0 / SOL",
+   89,
+   "no dip"
+  ],
+  [
+   "67 / SOL",
+   92,
+   "no dip"
+  ],
+  [
+   "\u05e4\u05dc\u05e1\u05d8\u05d9\u05df / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "HOLD / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "HOLD / SOL",
+   91,
+   "crash -100%"
+  ],
+  [
+   "AMANDA / SOL",
+   89,
+   "no dip"
+  ],
+  [
+   "NBC / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "STF / SOL",
+   96,
+   "crash -100%"
+  ],
+  [
+   "2027 / SOL",
+   86,
+   "crash -100%"
+  ],
+  [
+   "US.CUBA / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "AVENGERS / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "QUANT / SOL",
+   92,
+   "no dip"
+  ],
+  [
+   "BOGD / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "RUSH / SOL",
+   97,
+   "crash -100%"
+  ],
+  [
+   "SIMON / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   99,
+   "no dip"
+  ],
+  [
+   "RUSH / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "RUSH / SOL",
+   94,
+   "ran before the click"
+  ],
+  [
+   "2027 / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "CookieCoin / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "MAX / SOL",
+   98,
+   "crash -36%"
+  ],
+  [
+   "RUSH / SOL",
+   86,
+   "no dip"
+  ],
+  [
+   "F/R00MS / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "RUSH / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "MIMBO / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "2027 / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "SNIBBU / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "PERMA / SOL",
+   72,
+   "no dip"
+  ],
+  [
+   "Riftbrea / SOL",
+   96,
+   "ran before the click"
+  ],
+  [
+   "Swan / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "XIAOMEI / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "GTFS / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "WORTHLESS / SOL",
+   90,
+   "no dip"
+  ],
+  [
+   "WORTHLESS / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   75,
+   "crash -43%"
+  ],
+  [
+   "FEAR / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "GROK4.8 / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "LAUNCH2027 / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "three men / SOL",
+   98,
+   "no dip"
+  ],
+  [
+   "FEAR / SOL",
+   80,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "\u5b89\u53cb / SOL",
+   75,
+   "ran before the click"
+  ],
+  [
+   "NOVA / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "2028 / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "RECRUITER / SOL",
+   96,
+   "crash -100%"
+  ],
+  [
+   "FCR / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "BSOL / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "BURGER / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "BOT / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "BLOOD / SOL",
+   77,
+   "no dip"
+  ],
+  [
+   "PERMA / SOL",
+   80,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "RETIRE / SOL",
+   79,
+   "no dip"
+  ],
+  [
+   "TERMINUS / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   75,
+   "ran before the click"
+  ],
+  [
+   "RETIRE / SOL",
+   75,
+   "crash -100%"
+  ],
+  [
+   "oracle / SOL",
+   78,
+   "no dip"
+  ],
+  [
+   "US.CUBA / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "BNBGOAT / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   83,
+   "no dip"
+  ],
+  [
+   "RETIRE / SOL",
+   76,
+   "crash -43%"
+  ],
+  [
+   "FEAR / SOL",
+   86,
+   "crash -100%"
+  ],
+  [
+   "FCR / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "TNN / SOL",
+   78,
+   "ran before the click"
+  ],
+  [
+   "QPERPS / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "AINN / SOL",
+   93,
+   "no dip"
+  ],
+  [
+   "TNN / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "AIBC / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "VERITY / SOL",
+   89,
+   "no dip"
+  ],
+  [
+   "AIBC / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "DOF / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "TNN / SOL",
+   89,
+   "no dip"
+  ],
+  [
+   "P27 / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   79,
+   "no dip"
+  ],
+  [
+   "Communism / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "\u8715\u53d8 / SOL",
+   86,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "SPEEDRUN / SOL",
+   95,
+   "max trades tonight"
+  ],
+  [
+   "22M / SOL",
+   77,
+   "max trades tonight"
+  ],
+  [
+   "BUTT / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "\u5b89\u5c0f\u961f / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "RUSH / SOL",
+   78,
+   "max trades tonight"
+  ],
+  [
+   "RUSH / SOL",
+   87,
+   "max trades tonight"
+  ],
+  [
+   "Riftreaker / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "UGR / SOL",
+   83,
+   "max trades tonight"
+  ],
+  [
+   "VERITY / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "RIFTBRAKER / SOL",
+   97,
+   "max trades tonight"
+  ],
+  [
+   "\u0111\u1ed3ng / SOL",
+   91,
+   "max trades tonight"
+  ],
+  [
+   "UGR / SOL",
+   84,
+   "max trades tonight"
+  ],
+  [
+   "WORTHLESS / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "UGH / SOL",
+   86,
+   "max trades tonight"
+  ],
+  [
+   "VERITY / SOL",
+   75,
+   "max trades tonight"
+  ],
+  [
+   "RETIRE / SOL",
+   79,
+   "max trades tonight"
+  ]
+ ],
+ "scanner": {
+  "killed": 1955,
+  "passed": 161,
+  "rejected": 32,
+  "waiting": 30
+ },
+ "reasons": {
+  "room full": 1821,
+  "liquidity dropping": 123,
+  "never met liquidity/volume": 10,
+  "Top 10": 15,
+  "score below pass": 17,
+  "aged out": 1
+ },
+ "since_start": {
+  "nights": 15,
+  "trades": 7,
+  "pnl": 95.62,
+  "bands": {
+   "70-79": {
+    "n": 3,
+    "wins": 2,
+    "pnl": 12.63
+   },
+   "80+": {
+    "n": 4,
+    "wins": 3,
+    "pnl": 82.99
+   }
+  }
+ }
+}
