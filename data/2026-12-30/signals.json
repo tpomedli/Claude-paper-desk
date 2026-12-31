@@ -2276,5 +2276,72 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-31T01:33:46.499030-06:00",
+  "pool": "86ak4DNbmTBu3mPmtsmHrPNz2vAutJGk8xYkEZqgBmtD",
+  "token": "2fcNFF4VEEzR4A3BSAMeRicFaNpABu38BSh6kjxheY6w",
+  "name": "FAUCET / SOL",
+  "price": 2.753432916243814e-05,
+  "liq": 27211.3045,
+  "vol_h1": 590508.652712953,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 35.199999999999996
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$27,211 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "22m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
