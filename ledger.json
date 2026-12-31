@@ -1,6 +1,6 @@
 {
  "start_cash": 1000.0,
- "cash": 1095.62,
+ "cash": 1120.5,
  "trades": [
   {
    "name": "202\u2076\u2087 / SOL",
@@ -188,6 +188,131 @@
    "pct": 101.2,
    "open": false,
    "mins": 27
+  },
+  {
+   "name": "CLAUDE / SOL",
+   "pool": "Ef8kCziteyf34NaFPZ3XbxRCikgtRiTvCfrg441V3kwv",
+   "token": "6ypwDHiNX8Qif1NZWhB5ZtyrrFnUfjctkovj7MMhwCWR",
+   "score": 75,
+   "signal": "2026-12-31T00:03:46.506596-06:00",
+   "entry_ts": 1798697160,
+   "entry": 0.00012670958672452923,
+   "usd_in": 36.52,
+   "cap": "none",
+   "exit_ts": 1798697700,
+   "exits": [
+    [
+     "12:15am",
+     1.0,
+     0.000191498471200547,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 17.03,
+   "pct": 46.6,
+   "open": true,
+   "mins": 9
+  },
+  {
+   "name": "CLAUDE / SOL",
+   "pool": "EzRuaLN147nVvDDtVNL1FdaVy3KZPX4ibL8ErfQdwr6m",
+   "token": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
+   "score": 75,
+   "signal": "2026-12-31T00:18:46.498769-06:00",
+   "entry_ts": 1798698000,
+   "entry": 0.0001276869257180581,
+   "usd_in": 37.09,
+   "cap": "none",
+   "exit_ts": 1798698420,
+   "exits": [
+    [
+     "12:27am",
+     1.0,
+     9.576519428854358e-05,
+     "stop -25%"
+    ]
+   ],
+   "reason": "stop -25%",
+   "pnl": -10.1,
+   "pct": -27.2,
+   "open": false,
+   "mins": 7
+  },
+  {
+   "name": "PETRI / SOL",
+   "pool": "DVidqAYkD2XB6WgM323gH8NoJLbRw8Ayck6viNDkh4RQ",
+   "token": "HUfBv4BJo4MQkoWNvvCqJUZvDi6RFtvVxEeaGgPSbSeD",
+   "score": 75,
+   "signal": "2026-12-31T00:48:46.498722-06:00",
+   "entry_ts": 1798699740,
+   "entry": 1.5850676165166222e-05,
+   "usd_in": 36.75,
+   "cap": "none",
+   "exit_ts": 1798699920,
+   "exits": [
+    [
+     "12:52am",
+     1.0,
+     2.1137315641722863e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 10.8,
+   "pct": 29.4,
+   "open": true,
+   "mins": 3
+  },
+  {
+   "name": "UPONLY / SOL",
+   "pool": "NSg7Sc3b5PAjELkuZ8AfHQVUcQZKbafdYyAu6nHzVpw",
+   "token": "5Pf1x3kZC8R772f7bAxJaYXwP7U21RfVqbP3YCpHg4VM",
+   "score": 75,
+   "signal": "2026-12-31T01:18:46.500860-06:00",
+   "entry_ts": 1798701540,
+   "entry": 2.4052468468344496e-05,
+   "usd_in": 37.11,
+   "cap": "none",
+   "exit_ts": 1798702500,
+   "exits": [
+    [
+     "1:35am",
+     1.0,
+     3.180275040090763e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 10.5,
+   "pct": 28.3,
+   "open": true,
+   "mins": 16
+  },
+  {
+   "name": "FAUCET / SOL",
+   "pool": "86ak4DNbmTBu3mPmtsmHrPNz2vAutJGk8xYkEZqgBmtD",
+   "token": "2fcNFF4VEEzR4A3BSAMeRicFaNpABu38BSh6kjxheY6w",
+   "score": 75,
+   "signal": "2026-12-31T01:33:46.499030-06:00",
+   "entry_ts": 1798702440,
+   "entry": 2.582168019098516e-05,
+   "usd_in": 35.87,
+   "cap": "none",
+   "exit_ts": 1798704300,
+   "exits": [
+    [
+     "2:05am",
+     1.0,
+     2.412829936751352e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": -3.35,
+   "pct": -9.3,
+   "open": true,
+   "mins": 31
   }
  ],
  "nights": [
@@ -205,6 +330,7 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ]
 }
