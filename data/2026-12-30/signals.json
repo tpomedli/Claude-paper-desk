@@ -5492,5 +5492,541 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "TnkjoEZwUbvZ4MucRte63MjAuBKdHhtEc1zMYBZGWj4",
+  "token": "SnKonx3nUy1XC3CTJaWMwSzXGLRYu8AfUTyrJHY7bqv",
+  "name": "faucet / SOL",
+  "price": 6.934081645097563e-05,
+  "liq": 99276.5617,
+  "vol_h1": 1324553.94817507,
+  "score": 90,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.38,
+   "gt_score": 47.16883116883117
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$99,277 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "17m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "AgguuY4X4HJQmRiqt1f74GGEbSkfmfBaCUpwEeg8zGvU",
+  "token": "Hqz5wG8ztDtws3EYjFqfHVj37UjnAeMk9dY2x95BaRWy",
+  "name": "100M / SOL",
+  "price": 1.9546841277152524e-05,
+  "liq": 21785.6051,
+  "vol_h1": 387918.168698533,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 39.35584415584415
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$21,786 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "18m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "ACkEZfhW27KxgAn8Xg6JDvSw5xPEsut9ppzMu2FjwJVE",
+  "token": "GER9SdAhBDvAkK75cEDiFgvgJkxjxhMo6kN1EkykLuf8",
+  "name": "2027 / SOL",
+  "price": 2.4533581677004075e-08,
+  "liq": 19382.5189,
+  "vol_h1": 262726.658073468,
+  "score": 100,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 38.31688311688312
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$19,383 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "Hh1MpkTnJFA69muMJmU63H44DGksTfbi413USwskRsZ4",
+  "token": "6LxFCWH9UdTwLt5UQXv3eCWW4x28AbeFoyqy9fkqdNfu",
+  "name": "TRENCHIES / SOL",
+  "price": 0.00011880263722716083,
+  "liq": 17322.3513,
+  "vol_h1": 227876.683140717,
+  "score": 93,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.28,
+   "gt_score": 39.35584415584415
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$17,322 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "69zmhZdWAjnH8Rd2xnM4K64tVur11EdvYJ5ixjn6q62o",
+  "token": "5BqnJUPh8wfiuJWNmQw1sNsyRtFKJR3Tn7ohfkKNUcwa",
+  "name": "ZOLO / SOL",
+  "price": 2.2018964817016328e-05,
+  "liq": 30157.944,
+  "vol_h1": 64563.564114298,
+  "score": 86,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.55,
+   "gt_score": 34.24415584415585
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$30,158 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "25m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "AGwUzJTNLndCpGfm2jQGtztmgc3KKkxsrjU9AXEiBxXd",
+  "token": "FcdDRh9P5X8wKoVqC8QBU27jjdAbWfUXbnQvyZPpMtQF",
+  "name": "DOF / SOL",
+  "price": 0.00013270047130089057,
+  "liq": 18095.5217,
+  "vol_h1": 60950.0667645768,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 34.24415584415585
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$18,096 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "27m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "D3qubYLY2g5tXUzVDs4V4ueGuLpRd28fSrQ3h2LRt1Ga",
+  "token": "2RRkMx8msSt3mMtnS5FMxRhmXufJzgSBBie9QgPXGPJ2",
+  "name": "USFF / SOL",
+  "price": 0.0007297866859203583,
+  "liq": 19680.4399,
+  "vol_h1": 60804.1300611184,
+  "score": 87,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.52,
+   "gt_score": 35.28311688311689
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$19,680 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "26m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T04:18:46.502590-06:00",
+  "pool": "33gtSxp9hWTJ2KNoecRwGDbgjvFoitFowqv5ZLiJ4dCo",
+  "token": "39aBTE3JCByy8PGKhGDRAL7YFXGZ1fJWJZbkkUWdYrn8",
+  "name": "New year / SOL",
+  "price": 2.160661510169288e-05,
+  "liq": 29538.7446,
+  "vol_h1": 58742.8976637483,
+  "score": 87,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.54,
+   "gt_score": 35.28311688311689
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$29,539 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "24m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
