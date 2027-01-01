@@ -7837,5 +7837,206 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T06:00:09.918030-06:00",
+  "pool": "C2uCDDaZPNxS572RzjrrCNeEjyTvXAbW6FcpUAhXYFg8",
+  "token": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+  "name": "UOAF / SOL",
+  "price": 0.22447472073454153,
+  "liq": 1253712.9619,
+  "vol_h1": 14563566.6698306,
+  "score": 82,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.29,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 80.61077922077922
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "8.8%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$1,253,713 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "25m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T06:00:09.918030-06:00",
+  "pool": "GYaREcVWri32U6vYmTTHZPJExHmCCoSoygb3LqdZvzgZ",
+  "token": "6Zr6j46WAJRsyUnFEHWuj9LT7EaeU31GUfUSJQr5vRYB",
+  "name": "OPIUM / SOL",
+  "price": 2.206609363451159e-05,
+  "liq": 22468.4858,
+  "vol_h1": 319041.350190633,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$22,468 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T06:00:09.918030-06:00",
+  "pool": "3AfdMS2HMGx2pWHQgC5j4UxMCNKKECq6U7ZqU3PHdkCL",
+  "token": "CgU9yZLfXr8zVuuCJ4GKnA8oipJR4cZBprA9ETp9uzjS",
+  "name": "OPIUM / SOL",
+  "price": 6.375312659395786e-05,
+  "liq": 17386.509,
+  "vol_h1": 229883.72392319,
+  "score": 87,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.52,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$17,387 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "15m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
