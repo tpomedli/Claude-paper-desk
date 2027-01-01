@@ -7569,5 +7569,273 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T05:45:09.917073-06:00",
+  "pool": "CUQ69RceHTqrpAF426UNCzjcBkpAt1bfor9Ka25YCiWB",
+  "token": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+  "name": "UOAF / SOL",
+  "price": 0.2242583886966145,
+  "liq": 1258868.7883,
+  "vol_h1": 14720044.3631111,
+  "score": 82,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.29,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 80.61077922077922
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "8.8%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$1,258,869 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T05:45:09.917073-06:00",
+  "pool": "8Paqup7f984bsy1R7JfxdM5jfVTcxVifeamzq1WRmSdY",
+  "token": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+  "name": "UOAF / SOL",
+  "price": 0.2247365056685905,
+  "liq": 1244175.7556,
+  "vol_h1": 14693339.5785323,
+  "score": 82,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.29,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 80.61077922077922
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "8.8%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$1,244,176 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "24m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T05:45:09.917073-06:00",
+  "pool": "EYKsrsLUYrBAXgDUooxSjvvCy1t1aM24Wa3cicQ5KVe",
+  "token": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+  "name": "Opium / SOL",
+  "price": 6.687669610861829e-05,
+  "liq": 15958.9904,
+  "vol_h1": 342008.402206804,
+  "score": 79,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.84,
+   "gt_score": 48.97600649350649
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$15,959 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T05:45:09.917073-06:00",
+  "pool": "3XJoa6P5B6cxdXfvYN91U4HMH8kMjqWgBTtvS7m442FR",
+  "token": "2E5WDHwz3bbLwhrHnbEk1dSdHjbqUnRqaJJ3uu7tSLHL",
+  "name": "OPIUM / SOL",
+  "price": 5.487938621640595e-05,
+  "liq": 16029.6104,
+  "vol_h1": 277261.043643823,
+  "score": 92,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.32,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$16,030 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
