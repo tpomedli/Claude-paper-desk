@@ -2343,5 +2343,206 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T00:30:00.053675-06:00",
+  "pool": "GHctoNkXNjhZ1c46xGfCspsFDBJfzt7PCdyjSjXYxGg8",
+  "token": "HvheQM6PTjcwvURFxJDVYL3SdpoEkXxgLLcPVaBdvZhn",
+  "name": "AFK / SOL",
+  "price": 1.7131517847617857e-05,
+  "liq": 18840.7856,
+  "vol_h1": 132559.693568271,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$18,841 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "22m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T00:30:00.053675-06:00",
+  "pool": "HVm2vCnchWw7zffeozMKtWxEc8ThiVKuj2k215jnH5NB",
+  "token": "7Xb9xaYCY17owckWHSbe1tyumqJyqbZyeK7nMDPNPKyr",
+  "name": "UGR / SOL",
+  "price": 1.5441287858494928e-05,
+  "liq": 27324.6409,
+  "vol_h1": 66397.2006409063,
+  "score": 98,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.09,
+   "gt_score": 57.09090909090909
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$27,325 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "34m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T00:30:00.053675-06:00",
+  "pool": "MSjto4qYzRSMjsFGnpunQviZprP9XDn3fSszadzYHz8",
+  "token": "3kQuHqZ1Bwbi9v8GjuCbL8PNh4abvqJCL1WZ6NPp4mc4",
+  "name": "SIR / SOL",
+  "price": 1.8567901534203058e-05,
+  "liq": 28965.8134,
+  "vol_h1": 62513.1262185038,
+  "score": 96,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.16,
+   "gt_score": 57.09090909090909
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$28,966 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "32m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
