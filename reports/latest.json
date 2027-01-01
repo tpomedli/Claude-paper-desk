@@ -1,623 +1,218 @@
 {
- "night": "2026-12-30",
- "pnl": 24.88,
- "cash": 1120.5,
+ "night": "2026-12-31",
+ "pnl": 36.9,
+ "cash": 1157.4,
  "trades": [
   {
-   "name": "CLAUDE / SOL",
-   "pool": "Ef8kCziteyf34NaFPZ3XbxRCikgtRiTvCfrg441V3kwv",
-   "token": "6ypwDHiNX8Qif1NZWhB5ZtyrrFnUfjctkovj7MMhwCWR",
-   "score": 75,
-   "signal": "2026-12-31T00:03:46.506596-06:00",
-   "entry_ts": 1798697160,
-   "entry": 0.00012670958672452923,
-   "usd_in": 36.52,
+   "name": "UPTECH / SOL",
+   "pool": "AmurP4LwUcjgMZHGDfkFH4By2FvdnTxL1bU6UoTRKYZo",
+   "token": "jJmgkZESFU5FseEYjMi2XFhhUTnakw9NFYQksFuVAR8",
+   "score": 78,
+   "signal": "2026-12-31T22:30:00.056736-06:00",
+   "entry_ts": 1798777860,
+   "entry": 1.7066150484558786e-05,
+   "usd_in": 37.35,
    "cap": "none",
-   "exit_ts": 1798697700,
+   "exit_ts": 1798777860,
    "exits": [
     [
-     "12:15am",
+     "10:31pm",
      1.0,
-     0.000191498471200547,
+     1.6897178697582957e-05,
      "still open (marked)"
     ]
    ],
    "reason": "still open (marked)",
-   "pnl": 17.03,
-   "pct": 46.6,
+   "pnl": -1.47,
+   "pct": -3.9,
+   "open": true,
+   "mins": 0
+  },
+  {
+   "name": "\u9ed1\u6d1e / SOL",
+   "pool": "CT31dZhFWqnuJ4r87VgP4xKappjkZCKySxRkFFUFWpZW",
+   "token": "6LB7EjUkHCSH79qrKTYAXUP778stjwbK7cYKy3BE7777",
+   "score": 75,
+   "signal": "2026-12-31T22:45:00.052776-06:00",
+   "entry_ts": 1798778760,
+   "entry": 2.3380478278219353e-05,
+   "usd_in": 37.3,
+   "cap": "none",
+   "exit_ts": 1798778820,
+   "exits": [
+    [
+     "10:47pm",
+     1.0,
+     2.405115026276049e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": -0.07,
+   "pct": -0.2,
+   "open": true,
+   "mins": 1
+  },
+  {
+   "name": "FIRST2027 / SOL",
+   "pool": "5am7UB1HUTBPEBWmkfibPAn1EzPtPEQ8C9KGLrG2JsdR",
+   "token": "EWraUkGRmChUEhgyR9g4eFYoimhZRyYpP8zi9mcMxaKJ",
+   "score": 96,
+   "signal": "2026-12-31T23:30:00.057154-06:00",
+   "entry_ts": 1798782000,
+   "entry": 1.5142732137665172e-05,
+   "usd_in": 74.6,
+   "cap": "none",
+   "exit_ts": 1798782540,
+   "exits": [
+    [
+     "11:49pm",
+     1.0,
+     1.7318143292582958e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 8.17,
+   "pct": 11.0,
    "open": true,
    "mins": 9
   },
   {
-   "name": "CLAUDE / SOL",
-   "pool": "EzRuaLN147nVvDDtVNL1FdaVy3KZPX4ibL8ErfQdwr6m",
-   "token": "6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump",
-   "score": 75,
-   "signal": "2026-12-31T00:18:46.498769-06:00",
-   "entry_ts": 1798698000,
-   "entry": 0.0001276869257180581,
-   "usd_in": 37.09,
+   "name": "AGENT4 / SOL",
+   "pool": "7oDYfJYvxTAdUB75NbaDgQJ6jNCt2n4DSw7hwuJAtCMV",
+   "token": "Gc96hfThh1WcsfHRQgkw9YkNaH8KvUuRbQTqowQSMpby",
+   "score": 78,
+   "signal": "2026-12-31T23:15:00.052847-06:00",
+   "entry_ts": 1798782120,
+   "entry": 1.735035292199189e-05,
+   "usd_in": 34.81,
    "cap": "none",
-   "exit_ts": 1798698420,
+   "exit_ts": 1798782660,
    "exits": [
     [
-     "12:27am",
+     "11:51pm",
      1.0,
-     9.576519428854358e-05,
-     "stop -25%"
-    ]
-   ],
-   "reason": "stop -25%",
-   "pnl": -10.1,
-   "pct": -27.2,
-   "open": false,
-   "mins": 7
-  },
-  {
-   "name": "PETRI / SOL",
-   "pool": "DVidqAYkD2XB6WgM323gH8NoJLbRw8Ayck6viNDkh4RQ",
-   "token": "HUfBv4BJo4MQkoWNvvCqJUZvDi6RFtvVxEeaGgPSbSeD",
-   "score": 75,
-   "signal": "2026-12-31T00:48:46.498722-06:00",
-   "entry_ts": 1798699740,
-   "entry": 1.5850676165166222e-05,
-   "usd_in": 36.75,
-   "cap": "none",
-   "exit_ts": 1798699920,
-   "exits": [
-    [
-     "12:52am",
-     1.0,
-     2.1137315641722863e-05,
+     2.064893818443166e-05,
      "still open (marked)"
     ]
    ],
    "reason": "still open (marked)",
-   "pnl": 10.8,
-   "pct": 29.4,
+   "pnl": 5.38,
+   "pct": 15.5,
    "open": true,
-   "mins": 3
+   "mins": 9
   },
   {
-   "name": "UPONLY / SOL",
-   "pool": "NSg7Sc3b5PAjELkuZ8AfHQVUcQZKbafdYyAu6nHzVpw",
-   "token": "5Pf1x3kZC8R772f7bAxJaYXwP7U21RfVqbP3YCpHg4VM",
+   "name": "AFK / SOL",
+   "pool": "GHctoNkXNjhZ1c46xGfCspsFDBJfzt7PCdyjSjXYxGg8",
+   "token": "HvheQM6PTjcwvURFxJDVYL3SdpoEkXxgLLcPVaBdvZhn",
    "score": 75,
-   "signal": "2026-12-31T01:18:46.500860-06:00",
-   "entry_ts": 1798701540,
-   "entry": 2.4052468468344496e-05,
-   "usd_in": 37.11,
+   "signal": "2027-01-01T00:30:00.053675-06:00",
+   "entry_ts": 1798786260,
+   "entry": 1.6318585257967017e-05,
+   "usd_in": 37.75,
    "cap": "none",
-   "exit_ts": 1798702500,
+   "exit_ts": 1798789200,
    "exits": [
     [
-     "1:35am",
+     "1:40am",
      1.0,
-     3.180275040090763e-05,
+     2.791150335143781e-05,
      "still open (marked)"
     ]
    ],
    "reason": "still open (marked)",
-   "pnl": 10.5,
-   "pct": 28.3,
+   "pnl": 24.89,
+   "pct": 65.9,
    "open": true,
-   "mins": 16
-  },
-  {
-   "name": "FAUCET / SOL",
-   "pool": "86ak4DNbmTBu3mPmtsmHrPNz2vAutJGk8xYkEZqgBmtD",
-   "token": "2fcNFF4VEEzR4A3BSAMeRicFaNpABu38BSh6kjxheY6w",
-   "score": 75,
-   "signal": "2026-12-31T01:33:46.499030-06:00",
-   "entry_ts": 1798702440,
-   "entry": 2.582168019098516e-05,
-   "usd_in": 35.87,
-   "cap": "none",
-   "exit_ts": 1798704300,
-   "exits": [
-    [
-     "2:05am",
-     1.0,
-     2.412829936751352e-05,
-     "still open (marked)"
-    ]
-   ],
-   "reason": "still open (marked)",
-   "pnl": -3.35,
-   "pct": -9.3,
-   "open": true,
-   "mins": 31
+   "mins": 49
   }
  ],
  "skipped": [
   [
-   "XIAOMEI / SOL",
-   96,
-   "no dip"
-  ],
-  [
-   "FCR / SOL",
-   92,
-   "no dip"
-  ],
-  [
-   "YUTO / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "\u706b\u7f8a / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "YUTO / SOL",
-   100,
-   "crash -53%"
-  ],
-  [
-   "XPAY / SOL",
-   99,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   100,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   80,
-   "no dip"
-  ],
-  [
-   "UOAF / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "UFC / SOL",
-   84,
-   "no dip"
-  ],
-  [
-   "FAUCET / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   75,
-   "ran before the click"
-  ],
-  [
-   "FAUCET / SOL",
-   86,
-   "ran before the click"
-  ],
-  [
-   "CSBE / SOL",
-   77,
-   "no dip"
-  ],
-  [
-   "UFC / SOL",
-   77,
-   "no dip"
-  ],
-  [
-   "CLAUDE / SOL",
-   88,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   99,
-   "no dip"
-  ],
-  [
-   "FCR / SOL",
-   92,
-   "no dip"
-  ],
-  [
-   "Peter / SOL",
-   96,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   83,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   92,
-   "no dip"
-  ],
-  [
-   "UGR / SOL",
-   80,
-   "no dip"
-  ],
-  [
-   "CLAUDE / SOL",
-   98,
-   "no dip"
-  ],
-  [
-   "2028 / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   100,
-   "crash -100%"
-  ],
-  [
-   "FCR / SOL",
-   93,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   88,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   94,
-   "no dip"
-  ],
-  [
-   "CSBE / SOL",
-   93,
-   "no dip"
-  ],
-  [
-   "VIRUS / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "Qac / SOL",
-   85,
-   "crash -57%"
-  ],
-  [
-   "FCR / SOL",
-   78,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   94,
-   "no dip"
-  ],
-  [
-   "COUNT / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "7777 / SOL",
-   78,
-   "no dip"
-  ],
-  [
-   "LUDLOW / SOL",
-   75,
-   "crash -79%"
-  ],
-  [
-   "NEX Ai / SOL",
-   75,
-   "crash -99%"
-  ],
-  [
-   "USFF / SOL",
-   96,
-   "no dip"
-  ],
-  [
-   "FCR / SOL",
-   92,
-   "no dip"
-  ],
-  [
-   "bob / SOL",
-   78,
-   "no dip"
-  ],
-  [
-   "P27 / SOL",
-   100,
-   "no dip"
-  ],
-  [
-   "UGR / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "27 / SOL",
-   94,
-   "no dip"
-  ],
-  [
-   "FLOOD / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "Flood / SOL",
-   81,
-   "no dip"
-  ],
-  [
-   "Bosz / SOL",
-   84,
-   "no dip"
-  ],
-  [
-   "bob / SOL",
-   81,
-   "no dip"
-  ],
-  [
-   "ZOLO / SOL",
-   75,
-   "ran before the click"
-  ],
-  [
-   "CONFESS / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "ZNUT / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "ZNUT / SOL",
-   89,
-   "crash -97%"
-  ],
-  [
-   "P27 / SOL",
-   77,
-   "no dip"
-  ],
-  [
-   "NEW YEAR / SOL",
-   82,
-   "crash -35%"
-  ],
-  [
-   "P27 / SOL",
-   100,
-   "no dip"
-  ],
-  [
-   "bSOL / SOL",
-   94,
-   "crash -99%"
-  ],
-  [
-   "\u5e01\u5b89\u6545\u4e8b / SOL",
-   91,
-   "no dip"
-  ],
-  [
-   "REBIRTH / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "PLUTO / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "Candy / SOL",
-   96,
-   "crash -97%"
-  ],
-  [
-   "FELIPE / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "\u91cf\u5b50\u86d9 / SOL",
-   99,
-   "no dip"
-  ],
-  [
-   "Bosz / SOL",
-   84,
-   "no dip"
-  ],
-  [
-   "pippin / SOL",
-   96,
-   "crash -100%"
-  ],
-  [
-   "UGR / SOL",
-   89,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   90,
-   "no dip"
-  ],
-  [
-   "100M / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "2027 / SOL",
-   100,
-   "no dip"
-  ],
-  [
-   "TRENCHIES / SOL",
-   93,
-   "crash -52%"
-  ],
-  [
-   "ZOLO / SOL",
-   86,
-   "no dip"
-  ],
-  [
-   "DOF / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "USFF / SOL",
-   87,
-   "crash -99%"
-  ],
-  [
-   "New year / SOL",
-   87,
-   "crash -100%"
-  ],
-  [
-   "2027 / SOL",
-   88,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   96,
-   "crash -100%"
-  ],
-  [
-   "FCR / SOL",
-   100,
-   "no dip"
-  ],
-  [
-   "FCR / SOL",
-   100,
-   "no dip"
-  ],
-  [
    "FCR / SOL",
    95,
    "no dip"
   ],
   [
-   "MASTRA / SOL",
-   77,
-   "ran before the click"
+   "SANCTUARY / SOL",
+   75,
+   "no dip"
   ],
   [
-   "MM / SOL",
-   82,
+   "SHAUN / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "AGENT4 / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "P27 / SOL",
+   100,
    "no dip"
   ],
   [
    "10M / SOL",
-   75,
-   "ran before the click"
-  ],
-  [
-   "HNY2027 / SOL",
-   97,
+   90,
    "no dip"
   ],
   [
-   "\u6211\u4eec / SOL",
-   75,
+   "2027NYC / SOL",
+   93,
    "no dip"
   ],
   [
-   "SAM / SOL",
-   72,
-   "no dip"
-  ],
-  [
-   "Katniss / SOL",
-   99,
-   "no dip"
-  ],
-  [
-   "GOAT / SOL",
-   76,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "faucet / SOL",
-   78,
-   "no dip"
-  ],
-  [
-   "SAM / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "SAM / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "SAM / SOL",
-   88,
-   "no dip"
-  ],
-  [
-   "UGOS / SOL",
-   80,
-   "no dip"
-  ],
-  [
-   "HOLDERS / SOL",
-   91,
-   "no dip"
-  ],
-  [
-   "USFF / SOL",
-   78,
-   "no dip"
-  ],
-  [
-   "Katniss / SOL",
-   89,
-   "no dip"
-  ],
-  [
-   "FAUCET / SOL",
-   75,
-   "no dip"
-  ],
-  [
-   "SAM / SOL",
+   "FCR / SOL",
    81,
    "no dip"
   ],
   [
-   "SOLC / SOL",
-   95,
+   "FCR / SOL",
+   94,
    "no dip"
   ],
   [
-   "USFF / SOL",
-   78,
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "IT / SOL",
+   75,
+   "crash -36%"
+  ],
+  [
+   "FIRST2027 / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "100M / SOL",
+   83,
+   "no dip"
+  ],
+  [
+   "UGR / SOL",
+   77,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
    "no dip"
   ],
   [
@@ -626,138 +221,519 @@
    "no dip"
   ],
   [
-   "faucet / SOL",
-   94,
+   "FCR / SOL",
+   82,
    "no dip"
   ],
   [
-   "TURBO / SOL",
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "P27 / SOL",
    99,
    "no dip"
   ],
   [
-   "Zerebro / SOL",
+   "1ST / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "GUBA / SOL",
+   78,
+   "crash -100%"
+  ],
+  [
+   "FIRST2027 / SOL",
+   84,
+   "crash -100%"
+  ],
+  [
+   "GOAT / SOL",
+   87,
+   "crash -100%"
+  ],
+  [
+   "UGR / SOL",
+   98,
+   "no dip"
+  ],
+  [
+   "SIR / SOL",
+   96,
+   "crash -99%"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "DEX / SOL",
    75,
+   "crash -71%"
+  ],
+  [
+   "Dex / SOL",
+   94,
    "no dip"
   ],
   [
-   "OBLIT / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "YUTO / SOL",
-   95,
-   "no dip"
-  ],
-  [
-   "PSYOP / SOL",
+   "P27 / SOL",
    100,
    "no dip"
   ],
   [
-   "YUTO / SOL",
+   "MARGARET / SOL",
+   91,
+   "no dip"
+  ],
+  [
+   "SIR / SOL",
+   98,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "SYDNEY / SOL",
    75,
-   "cooldown after stop"
+   "crash -45%"
   ],
   [
-   "YUTO / SOL",
+   "Livestream / SOL",
+   89,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "SYDNEY / SOL",
+   86,
+   "no dip"
+  ],
+  [
+   "Zoe / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "SYDNEY / SOL",
+   78,
+   "no dip"
+  ],
+  [
+   "free / SOL",
    75,
-   "cooldown after stop"
+   "ran before the click"
   ],
   [
-   "AMM / SOL",
-   72,
-   "cooldown after stop"
+   "P27 / SOL",
+   99,
+   "no dip"
   ],
   [
-   "VIRUS / SOL",
-   75,
-   "max trades tonight"
+   "superdream / SOL",
+   92,
+   "no dip"
   ],
   [
-   "BOB / SOL",
-   83,
-   "max trades tonight"
+   "SYDNEY / SOL",
+   78,
+   "no dip"
   ],
   [
-   "ENERO / SOL",
-   83,
-   "max trades tonight"
+   "Ekko / SOL",
+   92,
+   "crash -100%"
   ],
   [
-   "COIN / SOL",
-   75,
-   "max trades tonight"
+   "SYDNEY / SOL",
+   88,
+   "no dip"
   ],
   [
-   "ZOLO / SOL",
-   75,
-   "max trades tonight"
-  ],
-  [
-   "STORM / SOL",
-   75,
-   "max trades tonight"
-  ],
-  [
-   "PLUTO / SOL",
-   75,
-   "max trades tonight"
-  ],
-  [
-   "UGR / SOL",
+   "NBC / SOL",
    79,
-   "max trades tonight"
+   "no dip"
   ],
   [
-   "Katniss / SOL",
+   "superdream / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "\u9f50\u590f / SOL",
    75,
-   "max trades tonight"
+   "no dip"
   ],
   [
-   "PLUTO / SOL",
+   "SAM / SOL",
+   88,
+   "crash -99%"
+  ],
+  [
+   "GTFS / SOL",
+   79,
+   "crash -94%"
+  ],
+  [
+   "FCR / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "SaturnCoin / SOL",
+   76,
+   "ran before the click"
+  ],
+  [
+   "GMC / SOL",
+   87,
+   "crash -100%"
+  ],
+  [
+   "UOAF / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "SAM / SOL",
    75,
-   "max trades tonight"
+   "crash -76%"
   ],
   [
-   "ELEPHANT / SOL",
-   77,
-   "max trades tonight"
+   "UOAF / SOL",
+   81,
+   "no dip"
   ],
   [
-   "KATNISS / SOL",
+   "UOAF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "R.N.A. / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "BRENDA / SOL",
    75,
+   "no dip"
+  ],
+  [
+   "P27 / SOL",
+   79,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "SYDNEY / SOL",
+   95,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   94,
+   "no dip"
+  ],
+  [
+   "FATIGUE / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "WNTV / SOL",
+   95,
+   "crash -99%"
+  ],
+  [
+   "USFF / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   78,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "USFF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "SOL / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "BUNNY / SOL",
+   76,
+   "no dip"
+  ],
+  [
+   "New Yea / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "\u8d22\u8fd0\u98de\u7f8a / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "USDC / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "FCR / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "SATP / SOL",
+   100,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   81,
+   "no dip"
+  ],
+  [
+   "Happy 2027 / SOL",
+   97,
+   "no dip"
+  ],
+  [
+   "NPC / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "LUMI / SOL",
+   96,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "Opium / SOL",
+   79,
+   "no dip"
+  ],
+  [
+   "OPIUM / SOL",
+   92,
+   "no dip"
+  ],
+  [
+   "UOAF / SOL",
+   82,
+   "no dip"
+  ],
+  [
+   "OPIUM / SOL",
+   75,
+   "no dip"
+  ],
+  [
+   "OPIUM / SOL",
+   87,
+   "no dip"
+  ],
+  [
+   "AGENT2 / SOL",
+   92,
+   "max trades tonight"
+  ],
+  [
+   "FART / SOL",
+   93,
    "max trades tonight"
   ]
  ],
  "scanner": {
-  "killed": 1448,
-  "passed": 125,
-  "rejected": 11,
+  "killed": 1890,
+  "passed": 120,
+  "rejected": 102,
   "waiting": 30
  },
  "reasons": {
-  "room full": 1352,
-  "liquidity dropping": 81,
-  "Top 10": 4,
-  "never met liquidity/volume": 15,
-  "score below pass": 7
+  "room full": 1797,
+  "liquidity dropping": 86,
+  "Top 10": 92,
+  "aged out": 1,
+  "never met liquidity/volume": 6,
+  "score below pass": 10
  },
  "since_start": {
-  "nights": 16,
-  "trades": 12,
-  "pnl": 120.5,
+  "nights": 17,
+  "trades": 17,
+  "pnl": 157.4,
   "bands": {
    "70-79": {
-    "n": 8,
-    "wins": 5,
-    "pnl": 37.51
+    "n": 12,
+    "wins": 7,
+    "pnl": 66.24
    },
    "80+": {
-    "n": 4,
-    "wins": 3,
-    "pnl": 82.99
+    "n": 5,
+    "wins": 4,
+    "pnl": 91.16
    }
   }
  }

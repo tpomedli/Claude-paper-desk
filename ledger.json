@@ -1,6 +1,6 @@
 {
  "start_cash": 1000.0,
- "cash": 1120.5,
+ "cash": 1157.4,
  "trades": [
   {
    "name": "202\u2076\u2087 / SOL",
@@ -313,6 +313,131 @@
    "pct": -9.3,
    "open": true,
    "mins": 31
+  },
+  {
+   "name": "UPTECH / SOL",
+   "pool": "AmurP4LwUcjgMZHGDfkFH4By2FvdnTxL1bU6UoTRKYZo",
+   "token": "jJmgkZESFU5FseEYjMi2XFhhUTnakw9NFYQksFuVAR8",
+   "score": 78,
+   "signal": "2026-12-31T22:30:00.056736-06:00",
+   "entry_ts": 1798777860,
+   "entry": 1.7066150484558786e-05,
+   "usd_in": 37.35,
+   "cap": "none",
+   "exit_ts": 1798777860,
+   "exits": [
+    [
+     "10:31pm",
+     1.0,
+     1.6897178697582957e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": -1.47,
+   "pct": -3.9,
+   "open": true,
+   "mins": 0
+  },
+  {
+   "name": "\u9ed1\u6d1e / SOL",
+   "pool": "CT31dZhFWqnuJ4r87VgP4xKappjkZCKySxRkFFUFWpZW",
+   "token": "6LB7EjUkHCSH79qrKTYAXUP778stjwbK7cYKy3BE7777",
+   "score": 75,
+   "signal": "2026-12-31T22:45:00.052776-06:00",
+   "entry_ts": 1798778760,
+   "entry": 2.3380478278219353e-05,
+   "usd_in": 37.3,
+   "cap": "none",
+   "exit_ts": 1798778820,
+   "exits": [
+    [
+     "10:47pm",
+     1.0,
+     2.405115026276049e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": -0.07,
+   "pct": -0.2,
+   "open": true,
+   "mins": 1
+  },
+  {
+   "name": "FIRST2027 / SOL",
+   "pool": "5am7UB1HUTBPEBWmkfibPAn1EzPtPEQ8C9KGLrG2JsdR",
+   "token": "EWraUkGRmChUEhgyR9g4eFYoimhZRyYpP8zi9mcMxaKJ",
+   "score": 96,
+   "signal": "2026-12-31T23:30:00.057154-06:00",
+   "entry_ts": 1798782000,
+   "entry": 1.5142732137665172e-05,
+   "usd_in": 74.6,
+   "cap": "none",
+   "exit_ts": 1798782540,
+   "exits": [
+    [
+     "11:49pm",
+     1.0,
+     1.7318143292582958e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 8.17,
+   "pct": 11.0,
+   "open": true,
+   "mins": 9
+  },
+  {
+   "name": "AGENT4 / SOL",
+   "pool": "7oDYfJYvxTAdUB75NbaDgQJ6jNCt2n4DSw7hwuJAtCMV",
+   "token": "Gc96hfThh1WcsfHRQgkw9YkNaH8KvUuRbQTqowQSMpby",
+   "score": 78,
+   "signal": "2026-12-31T23:15:00.052847-06:00",
+   "entry_ts": 1798782120,
+   "entry": 1.735035292199189e-05,
+   "usd_in": 34.81,
+   "cap": "none",
+   "exit_ts": 1798782660,
+   "exits": [
+    [
+     "11:51pm",
+     1.0,
+     2.064893818443166e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 5.38,
+   "pct": 15.5,
+   "open": true,
+   "mins": 9
+  },
+  {
+   "name": "AFK / SOL",
+   "pool": "GHctoNkXNjhZ1c46xGfCspsFDBJfzt7PCdyjSjXYxGg8",
+   "token": "HvheQM6PTjcwvURFxJDVYL3SdpoEkXxgLLcPVaBdvZhn",
+   "score": 75,
+   "signal": "2027-01-01T00:30:00.053675-06:00",
+   "entry_ts": 1798786260,
+   "entry": 1.6318585257967017e-05,
+   "usd_in": 37.75,
+   "cap": "none",
+   "exit_ts": 1798789200,
+   "exits": [
+    [
+     "1:40am",
+     1.0,
+     2.791150335143781e-05,
+     "still open (marked)"
+    ]
+   ],
+   "reason": "still open (marked)",
+   "pnl": 24.89,
+   "pct": 65.9,
+   "open": true,
+   "mins": 49
   }
  ],
  "nights": [
@@ -331,6 +456,7 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ]
 }
