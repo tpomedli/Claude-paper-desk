@@ -400,5 +400,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-31T22:45:00.052776-06:00",
+  "pool": "CT31dZhFWqnuJ4r87VgP4xKappjkZCKySxRkFFUFWpZW",
+  "token": "6LB7EjUkHCSH79qrKTYAXUP778stjwbK7cYKy3BE7777",
+  "name": "\u9ed1\u6d1e / SOL",
+  "price": 2.4568463502610597e-05,
+  "liq": 24882.2726,
+  "vol_h1": 314856.704436671,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 58.285714285714285
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$24,882 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "15m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2026-12-31T22:45:00.052776-06:00",
+  "pool": "nf3vBGxUf11LboW9gcDp8GPMY7PshtZpu7tSk3FuFMi",
+  "token": "81LFAm1c3kMavrkxTgptc8NGYmi2hPiriP9EtPKKrdE8",
+  "name": "10M / SOL",
+  "price": 0.00019790063618154845,
+  "liq": 32197.2642,
+  "vol_h1": 108213.735532312,
+  "score": 90,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.41,
+   "gt_score": 57.09090909090909
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$32,197 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
