@@ -7167,5 +7167,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T05:15:09.917468-06:00",
+  "pool": "BZvUh61YMhB1wqTyiD6gBfwL1JoNJvmBofquL3aRej8w",
+  "token": "FCT4cR5bTTMCT5ZCQgd1McDMhLWDB1JrWxk8kJeRxX2a",
+  "name": "FCR / SOL",
+  "price": 5.208493719840673e-05,
+  "liq": 92513.8528,
+  "vol_h1": 979866.36940196,
+  "score": 96,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.17,
+   "gt_score": 63.63636363636363
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$92,514 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T05:15:09.917468-06:00",
+  "pool": "5HprZbdXb2eZ5x9R8VUusuFrVZfwRWJG8mQ3fTkpnpyE",
+  "token": "CnzXmRTrjv7fSth5en2c4zMLgFXBknhsBmphBfX4hP5c",
+  "name": "SATP / SOL",
+  "price": 1.0686818531321135e-07,
+  "liq": 23799.3405,
+  "vol_h1": 31454.6719560745,
+  "score": 100,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 54.5974025974026
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$23,799 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
