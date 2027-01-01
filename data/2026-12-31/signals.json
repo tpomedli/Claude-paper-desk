@@ -534,5 +534,72 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2026-12-31T23:00:00.052624-06:00",
+  "pool": "7ugdaC4qqbC325nbq8MgpHC2Ne2xEFyBDJYfa1E8t4nz",
+  "token": "DVJVguZZDNb53Q9YT5irLHpqpbfpYLMd5J7b3LAW9hPK",
+  "name": "2027NYC / SOL",
+  "price": 1.8407722294446146e-05,
+  "liq": 28597.6956,
+  "vol_h1": 29008.8629178945,
+  "score": 93,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.27,
+   "gt_score": 52.0
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$28,598 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
