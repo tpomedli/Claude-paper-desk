@@ -4822,5 +4822,273 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T03:00:09.918243-06:00",
+  "pool": "E85MioTY6WAYE96wQzYQJmrQ6dY85wceYkmnjiVafqa5",
+  "token": "BosVewJ94Vrz9yikUz6yGMukx9iS7iBZwm3SuLHpump",
+  "name": "NBC / SOL",
+  "price": 0.12348151723938783,
+  "liq": 111132.3565,
+  "vol_h1": 6332888.39087274,
+  "score": 79,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.16,
+   "flush": 1.0,
+   "chase": 0.01,
+   "gt_score": 80.25974025974025
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "0.9%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$111,132 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T03:00:09.918243-06:00",
+  "pool": "Cm1HD3v193jMYdSUYBFv6qEW6Sd1kivBJCVgUdMdAUQr",
+  "token": "MHtA5BMtr142LA88di2UgWA6mFDAqERqaygdKy8EEXG",
+  "name": "superdream / SOL",
+  "price": 4.918970915803876e-05,
+  "liq": 82426.1217,
+  "vol_h1": 892627.993756404,
+  "score": 95,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.19,
+   "gt_score": 37.4025974025974
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$82,426 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "20m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T03:00:09.918243-06:00",
+  "pool": "BF3P8okANwF5rZ8CqiPSDxM8Mhz9MeaCZNoswQCWYy7p",
+  "token": "6TFbzPGvBxxD466daYxBusVutVbkR4uZQ9wkiJ5yMmHS",
+  "name": "\u9f50\u590f / SOL",
+  "price": 2.2081524425105285e-05,
+  "liq": 20495.532,
+  "vol_h1": 352560.528901036,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 33.13698701298701
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$20,496 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "21m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T03:00:09.918243-06:00",
+  "pool": "5LvPEQpxZdSzASLAK6ia7kF5UaPnWUmQSTknqqTenemA",
+  "token": "9j5fKkfJ3SnFSZxwQMsdnM3YkVh65rviX7EMZD95bRoY",
+  "name": "SAM / SOL",
+  "price": 1.9897558920940176e-05,
+  "liq": 28542.1627,
+  "vol_h1": 67576.7087365408,
+  "score": 88,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.48,
+   "gt_score": 52.935064935064936
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$28,542 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "26m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
