@@ -3013,5 +3013,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-01T01:15:00.054942-06:00",
+  "pool": "GLRvax1ZWgzCjsydjEeC4Tm1hjLi23Wi3D3LWrx9PZER",
+  "token": "5ETNheqjmMQMb2BLkuKD4Qgx6imbx79ZSdty71SfZz4",
+  "name": "MARGARET / SOL",
+  "price": 6.462389487761237e-05,
+  "liq": 95022.8278,
+  "vol_h1": 1637902.4413965,
+  "score": 91,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.35,
+   "gt_score": 66.75324675324676
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$95,023 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "22m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-01T01:15:00.054942-06:00",
+  "pool": "FNByFi6PeMes3Pxo7TqPV5jJ1wGmC7dV6NyoNkek9chZ",
+  "token": "A1D2MZaedcaTnbRHNqs9GDE25XEZzU3r8ReKn9i9zCo",
+  "name": "SIR / SOL",
+  "price": 1.6801188206023388e-05,
+  "liq": 27595.3606,
+  "vol_h1": 34302.1945424119,
+  "score": 98,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.09,
+   "gt_score": 54.29029220779221
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$27,595 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "20m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
