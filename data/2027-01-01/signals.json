@@ -400,5 +400,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-02T02:25:53.440475-06:00",
+  "pool": "7m5zNoABG9aQSZKu6Srd6w63p2C8mHodkanJemwHkcy3",
+  "token": "C96uxz4MWZKVvttpFvEYkJocQQnRezqAeAWmUPapump",
+  "name": "P27 / SOL",
+  "price": 1.1462860670588013,
+  "liq": 724509.2095,
+  "vol_h1": 35402801.2981712,
+  "score": 79,
+  "parts": {
+   "alive": 1.0,
+   "organic": 0.16,
+   "flush": 1.0,
+   "chase": 0.01,
+   "gt_score": 84.4155844155844
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "0.3%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$724,509 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-02T02:25:53.440475-06:00",
+  "pool": "7iTuk7JjEkS1JPBGeyc1JojqNdDCf3wbbKVLW3mVtSoM",
+  "token": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+  "name": "Greg / SOL",
+  "price": 9.949269428626432e-05,
+  "liq": 21297.9653,
+  "vol_h1": 323655.148205182,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 56.98701298701299
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$21,298 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "14m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
