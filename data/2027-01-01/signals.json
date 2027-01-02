@@ -1472,5 +1472,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-02T03:40:53.440207-06:00",
+  "pool": "EnRGc7MJUXEYnrBs1QURLNZZ6Cji27nBzxRp4DrXmWTe",
+  "token": "ugh8DLqt1fyjkY8nzyeos9H3YdjtSHXSCDwQdzk4kZ7",
+  "name": "OFFICIAL / SOL",
+  "price": 0.0002663447204750006,
+  "liq": 25796.2276,
+  "vol_h1": 373624.171974443,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 49.74641558441558
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$25,796 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "16m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-02T03:40:53.440207-06:00",
+  "pool": "5F4y6zvyGxe3yy1HaeDk5TeJkyxBM8CCQa6Q8GtkCuSU",
+  "token": "96ebw7izZpEpVT3TarYiTe8BAnSUPnN9XEtRjA81mJTW",
+  "name": "Koko / SOL",
+  "price": 1.8706632444776393e-05,
+  "liq": 30022.9296,
+  "vol_h1": 294225.067230585,
+  "score": 92,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.3,
+   "gt_score": 42.701298701298704
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$30,023 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "12m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
