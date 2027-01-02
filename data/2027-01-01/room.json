@@ -1,0 +1,2232 @@
+{
+ "6qNd19hRFUi8A5TA9SNcjFKmH7SG9q2f5mDZwuXpLGDG": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 0,
+  "snap": {
+   "pool": "6qNd19hRFUi8A5TA9SNcjFKmH7SG9q2f5mDZwuXpLGDG",
+   "token": "Dm8sWGeNHFk97yGnEFaYZdPRgZHzycvhpyqHrPwPpump",
+   "name": "P27 / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:39:55Z",
+   "price": 0.015193887368466278,
+   "liq": null,
+   "fdv": 15111448.3288483,
+   "vol_m5": 1.1464238417,
+   "vol_h1": 1.1464238417,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "buyers_m5": 0,
+   "sellers_m5": 1,
+   "buyers_h1": 0,
+   "sellers_h1": 1
+  }
+ },
+ "C8bstws9SX3ZxUi9JVfDLLBTwezm8rGaCsuZMEZoWSfZ": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 1315.43866312411,
+  "snap": {
+   "pool": "C8bstws9SX3ZxUi9JVfDLLBTwezm8rGaCsuZMEZoWSfZ",
+   "token": "ATxR3WmCP9VjfMkoU7xmwArYVDbDzPBPdb6f6LTx12wL",
+   "name": "LiveWar / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:39:49Z",
+   "price": 2.3521594512205115e-05,
+   "liq": 1315.43866312411,
+   "fdv": 23536.11553,
+   "vol_m5": 0.002861512618,
+   "vol_h1": 0.002861512618,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "B1nwkBwb2SVKX5xrAs1U77XfMXDyZRPHyaEMzv8tWiGC": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 3173.08500790502,
+  "snap": {
+   "pool": "B1nwkBwb2SVKX5xrAs1U77XfMXDyZRPHyaEMzv8tWiGC",
+   "token": "3NYvrwppVf6Xs28gEgLpFnVkAoFvb6o2UL3LRaEHpump",
+   "name": "MIHAO / USDC",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:48Z",
+   "price": 4.0008637093746245e-06,
+   "liq": 3173.08500790502,
+   "fdv": 4000.863709,
+   "vol_m5": 0.8960760192,
+   "vol_h1": 0.8960760192,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "7fvhbzZjvTBoAh82J65gMA1mh5tmdgfkESSCF47VjP3T": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 603.605996667771,
+  "snap": {
+   "pool": "7fvhbzZjvTBoAh82J65gMA1mh5tmdgfkESSCF47VjP3T",
+   "token": "7Pi3Qm69vyt9wK4o595aY65tvPkGUhaX9sve7kYWCbmu",
+   "name": "COSMICUN / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:46Z",
+   "price": 4.669694220056641e-07,
+   "liq": 603.605996667771,
+   "fdv": 3660.566598,
+   "vol_m5": 0.6461654587,
+   "vol_h1": 0.6461654587,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 0,
+   "sells_m5": 1,
+   "buyers_m5": 0,
+   "sellers_m5": 1,
+   "buyers_h1": 0,
+   "sellers_h1": 1
+  }
+ },
+ "ESdrirmd1j2cdeE1FEx3ddbfRS7sbJdqQQNqcGXvVkeo": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 1665.55619216782,
+  "snap": {
+   "pool": "ESdrirmd1j2cdeE1FEx3ddbfRS7sbJdqQQNqcGXvVkeo",
+   "token": "6THqqwWVuUD7NtEPpgh7SxTJQ2rAJbwoLCKs8eW5pump",
+   "name": "SBALL / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:45Z",
+   "price": 2.0559221995289257e-06,
+   "liq": 1665.55619216782,
+   "fdv": 2102.451782,
+   "vol_m5": 28.2910280512,
+   "vol_h1": 28.2910280512,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "8Yc5Yb8R91JzYDbxWqnspCTbTATAUWQbGfJT9vsawggH": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 164.450022014068,
+  "snap": {
+   "pool": "8Yc5Yb8R91JzYDbxWqnspCTbTATAUWQbGfJT9vsawggH",
+   "token": "2fUpKwWiBiik9w7gfTsUzFxyWzvtSE1D61bB4RNZ1TYE",
+   "name": "FOXV / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:44Z",
+   "price": 2.1001865896406116e-07,
+   "liq": 164.450022014068,
+   "fdv": 3209.937546,
+   "vol_m5": 3.4515053994,
+   "vol_h1": 3.4515053994,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "7ZDkpwfoH16pzbuNn8hczVziEGzUNSsMCDsGaS5RRB4s": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 669.266799262419,
+  "snap": {
+   "pool": "7ZDkpwfoH16pzbuNn8hczVziEGzUNSsMCDsGaS5RRB4s",
+   "token": "Hmn62S5yUop1wmrcVA4qmuy8Q8RHzaGmkHFgHKUu4pcQ",
+   "name": "NOVALUE / ACN",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:42Z",
+   "price": 8.438618071647461e-07,
+   "liq": 669.266799262419,
+   "fdv": 779.5780228,
+   "vol_m5": 5.6195334169,
+   "vol_h1": 5.6195334169,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "AEJSdmqoks44igEwQmBVac7gg32zMR58Xz3jMg1oePn8": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 2213.53483175152,
+  "snap": {
+   "pool": "AEJSdmqoks44igEwQmBVac7gg32zMR58Xz3jMg1oePn8",
+   "token": "99oEe9i9yF1NJCH8VqkbsGxdc6xvV2tNxx1Vi8onpump",
+   "name": "BRAINROT / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:41Z",
+   "price": 3.940046516657209e-06,
+   "liq": 2213.53483175152,
+   "fdv": 3429.156368,
+   "vol_m5": 7.4625454495,
+   "vol_h1": 7.4625454495,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "2rHWYur85X2CWKAawqu1o2s3QsHiuwKbbT97y1DdJGBY": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 335.0472,
+  "snap": {
+   "pool": "2rHWYur85X2CWKAawqu1o2s3QsHiuwKbbT97y1DdJGBY",
+   "token": "HoxqMCvRzevDfnrHCgDATZqwK7pD1QLzX6fFuxj8WMUJ",
+   "name": "le44 / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:36Z",
+   "price": 1.0774876556311616e-07,
+   "liq": 335.0472,
+   "fdv": 541.739046,
+   "vol_m5": 102.2668042222,
+   "vol_h1": 102.2668042222,
+   "pc_m5": -83.123,
+   "pc_h1": -83.123,
+   "buys_m5": 20,
+   "sells_m5": 18,
+   "buyers_m5": 12,
+   "sellers_m5": 5,
+   "buyers_h1": 12,
+   "sellers_h1": 5
+  }
+ },
+ "BT9GS7bXkELy3oZKshgWGmpmSzHJKcpN8dpqhzMRer6p": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1754.6626,
+  "snap": {
+   "pool": "BT9GS7bXkELy3oZKshgWGmpmSzHJKcpN8dpqhzMRer6p",
+   "token": "gGT2MzoEGV1dk2NUfEkLJT4rA1DzpgFwtrRoPgzpump",
+   "name": "BACKER / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:33Z",
+   "price": 2.1700171533423756e-06,
+   "liq": 1754.6626,
+   "fdv": 2440.566139,
+   "vol_m5": 807.2386821886,
+   "vol_h1": 807.2386821886,
+   "pc_m5": 47.507,
+   "pc_h1": 47.507,
+   "buys_m5": 19,
+   "sells_m5": 9,
+   "buyers_m5": 18,
+   "sellers_m5": 6,
+   "buyers_h1": 18,
+   "sellers_h1": 6
+  }
+ },
+ "EygVCN5CH5NomaHehDULnyefJE8T7iV32BvGvvzgeZC7": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 623.0874,
+  "snap": {
+   "pool": "EygVCN5CH5NomaHehDULnyefJE8T7iV32BvGvvzgeZC7",
+   "token": "xmFCNqx9KiAStQMb1KqhMjkP4eHt6JHmubNWokTpump",
+   "name": "DOGE PAID / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:30Z",
+   "price": 4.1032499291005234e-07,
+   "liq": 623.0874,
+   "fdv": 3139.803224,
+   "vol_m5": 26.4069267919,
+   "vol_h1": 26.4069267919,
+   "pc_m5": -2.27,
+   "pc_h1": -2.27,
+   "buys_m5": 5,
+   "sells_m5": 3,
+   "buyers_m5": 3,
+   "sellers_m5": 2,
+   "buyers_h1": 3,
+   "sellers_h1": 2
+  }
+ },
+ "5mAY75ED42oHDshNBXZcjWZZ5s2JMQ2r2PzK4YH5gzzv": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 1679.2903,
+  "snap": {
+   "pool": "5mAY75ED42oHDshNBXZcjWZZ5s2JMQ2r2PzK4YH5gzzv",
+   "token": "8jmvJsyevWi1pTDsrLL6zySS1k1RFUta7u4XndWopump",
+   "name": "bang / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:29Z",
+   "price": 4.798384589527222e-06,
+   "liq": 1679.2903,
+   "fdv": 5381.751102,
+   "vol_m5": 13.7379201019,
+   "vol_h1": 13.7379201019,
+   "pc_m5": 67.51,
+   "pc_h1": 67.51,
+   "buys_m5": 9,
+   "sells_m5": 4,
+   "buyers_m5": 3,
+   "sellers_m5": 1,
+   "buyers_h1": 3,
+   "sellers_h1": 1
+  }
+ },
+ "H4qg2dn3cWwjf5h1RMnYB1Ts85NmqhbmuXVnpd8znH6C": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 58.3132,
+  "snap": {
+   "pool": "H4qg2dn3cWwjf5h1RMnYB1Ts85NmqhbmuXVnpd8znH6C",
+   "token": "484Lo41RBKivjBu8yMyH8gnCUXYh6pvrwJnfptUfXvS4",
+   "name": "Jumpmanos / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:27Z",
+   "price": 4.1343256757957656e-08,
+   "liq": 58.3132,
+   "fdv": 200.7694942,
+   "vol_m5": 119.3922194883,
+   "vol_h1": 119.3922194883,
+   "pc_m5": -93.744,
+   "pc_h1": -93.744,
+   "buys_m5": 33,
+   "sells_m5": 31,
+   "buyers_m5": 10,
+   "sellers_m5": 6,
+   "buyers_h1": 10,
+   "sellers_h1": 6
+  }
+ },
+ "Axw7FBEUBXujx4w2aHWcBSFBEnGvWkRuRwiadH4hwFCM": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 168.8326,
+  "snap": {
+   "pool": "Axw7FBEUBXujx4w2aHWcBSFBEnGvWkRuRwiadH4hwFCM",
+   "token": "2ppPgd5TJG17MRQC3bbkBV2T2BHQT28P98dQz9Twpump",
+   "name": "BAGDOG / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:25Z",
+   "price": 1.2618219985698486e-07,
+   "liq": 168.8326,
+   "fdv": 200.195579,
+   "vol_m5": 239.7500708887,
+   "vol_h1": 239.7500708887,
+   "pc_m5": -93.788,
+   "pc_h1": -93.788,
+   "buys_m5": 46,
+   "sells_m5": 39,
+   "buyers_m5": 10,
+   "sellers_m5": 4,
+   "buyers_h1": 10,
+   "sellers_h1": 4
+  }
+ },
+ "6JV6SN7qKzojB54ErNBPsUkiV2etMuxt56fYBWD4qQds": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 2722.1404,
+  "snap": {
+   "pool": "6JV6SN7qKzojB54ErNBPsUkiV2etMuxt56fYBWD4qQds",
+   "token": "86s55pdR1qgD32U8D8KUjKZioPxAJoWp2MTBZ74pump",
+   "name": "$LEANBOY / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:20Z",
+   "price": 4.179733743085001e-06,
+   "liq": 2722.1404,
+   "fdv": 4176.513135,
+   "vol_m5": 1291.0346144937,
+   "vol_h1": 1291.0346144937,
+   "pc_m5": -5.13,
+   "pc_h1": -5.13,
+   "buys_m5": 42,
+   "sells_m5": 9,
+   "buyers_m5": 38,
+   "sellers_m5": 9,
+   "buyers_h1": 38,
+   "sellers_h1": 9
+  }
+ },
+ "C2nn8WEA87epGMvxAY5nsL8HhVKwHjHEg1Wq5bEhX6h": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 100.9868,
+  "snap": {
+   "pool": "C2nn8WEA87epGMvxAY5nsL8HhVKwHjHEg1Wq5bEhX6h",
+   "token": "DR2awd4eoTB2Hx9CCb4AN6dKSjHrbLGD9Ca6ModL8v8N",
+   "name": "JRDL / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:18Z",
+   "price": 8.000963268008438e-08,
+   "liq": 100.9868,
+   "fdv": 119.74853484,
+   "vol_m5": 720.2568841354,
+   "vol_h1": 720.2568841354,
+   "pc_m5": -96.279,
+   "pc_h1": -96.279,
+   "buys_m5": 48,
+   "sells_m5": 48,
+   "buyers_m5": 15,
+   "sellers_m5": 12,
+   "buyers_h1": 15,
+   "sellers_h1": 12
+  }
+ },
+ "GL9zumBzdnPyQY3NJbxLDpXTa34tuRUb5WF2fp5SqGqZ": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 963.0065,
+  "snap": {
+   "pool": "GL9zumBzdnPyQY3NJbxLDpXTa34tuRUb5WF2fp5SqGqZ",
+   "token": "29X1gk6zGjcbTQcRWu2odZjtmWcZN5Q3VxwMT1zgpump",
+   "name": "CORRECTOMUNDO / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:12Z",
+   "price": 1.212175153145951e-06,
+   "liq": 963.0065,
+   "fdv": 2424.350306,
+   "vol_m5": 33.2813934618,
+   "vol_h1": 33.2813934618,
+   "pc_m5": -25.262,
+   "pc_h1": -25.262,
+   "buys_m5": 10,
+   "sells_m5": 14,
+   "buyers_m5": 3,
+   "sellers_m5": 3,
+   "buyers_h1": 3,
+   "sellers_h1": 3
+  }
+ },
+ "XNW9n2aRmYLYzcV8Xa7bUisATASzPkiSMAmfYpfP1PR": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 2131.3837,
+  "snap": {
+   "pool": "XNW9n2aRmYLYzcV8Xa7bUisATASzPkiSMAmfYpfP1PR",
+   "token": "F4ZV6z3ntUsBFz7QojqYMVvbDMm3SverkensduAwpump",
+   "name": "lamb / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:10Z",
+   "price": 2.0654323628810473e-06,
+   "liq": 2131.3837,
+   "fdv": 2920.470038,
+   "vol_m5": 2906.7026609995,
+   "vol_h1": 2906.7026609995,
+   "pc_m5": 65.723,
+   "pc_h1": 65.723,
+   "buys_m5": 55,
+   "sells_m5": 47,
+   "buyers_m5": 40,
+   "sellers_m5": 28,
+   "buyers_h1": 40,
+   "sellers_h1": 28
+  }
+ },
+ "7CvBjRwo8eA7QsH4bBQWQMBrAK3632Tgk24EV5iRgEAW": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 6282.1938,
+  "snap": {
+   "pool": "7CvBjRwo8eA7QsH4bBQWQMBrAK3632Tgk24EV5iRgEAW",
+   "token": "GRzoJU9QeM2KCCW9z8TnvrnYdUghsuEAiDGptkTyGKUC",
+   "name": "TURBOSLO / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:08Z",
+   "price": 8.59046542874513e-06,
+   "liq": 6282.1938,
+   "fdv": 15987.510108,
+   "vol_m5": 231.17591157,
+   "vol_h1": 231.17591157,
+   "pc_m5": 396.808,
+   "pc_h1": 396.808,
+   "buys_m5": 43,
+   "sells_m5": 39,
+   "buyers_m5": 11,
+   "sellers_m5": 10,
+   "buyers_h1": 11,
+   "sellers_h1": 10
+  }
+ },
+ "3ZdSUDD136Gjtds3m7hixsJkgyFsZwCTqzZRuNcXUJiJ": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 221.3368,
+  "snap": {
+   "pool": "3ZdSUDD136Gjtds3m7hixsJkgyFsZwCTqzZRuNcXUJiJ",
+   "token": "F6d8CgJUKPzCTN5qrhbokPBR4AiwG7ZJgXQ3yJ82pZsD",
+   "name": "TIGERV / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:07Z",
+   "price": 2.7909040025483274e-07,
+   "liq": 221.3368,
+   "fdv": 918.4514036,
+   "vol_m5": 33.5204271635,
+   "vol_h1": 33.5204271635,
+   "pc_m5": -71.462,
+   "pc_h1": -71.462,
+   "buys_m5": 37,
+   "sells_m5": 38,
+   "buyers_m5": 6,
+   "sellers_m5": 3,
+   "buyers_h1": 6,
+   "sellers_h1": 3
+  }
+ },
+ "9LEvW2bFb28g3uiLXeRkVpgMe6Toj4rkAtTzEfVjH4TH": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1306.2091,
+  "snap": {
+   "pool": "9LEvW2bFb28g3uiLXeRkVpgMe6Toj4rkAtTzEfVjH4TH",
+   "token": "B2M2SkjUownBa6dmJ2pmrNquoTHynACdEFFQ7HLvpump",
+   "name": "CBG / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:07Z",
+   "price": 1.647014376618529e-06,
+   "liq": 1306.2091,
+   "fdv": 1647.014377,
+   "vol_m5": 239.7936423892,
+   "vol_h1": 239.7936423892,
+   "pc_m5": 2.643,
+   "pc_h1": 2.643,
+   "buys_m5": 3,
+   "sells_m5": 2,
+   "buyers_m5": 3,
+   "sellers_m5": 2,
+   "buyers_h1": 3,
+   "sellers_h1": 2
+  }
+ },
+ "AxvByp8XXSUemAiQkgR8r1DHdHsU19rgRdBVhVaykwfG": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 233.3316,
+  "snap": {
+   "pool": "AxvByp8XXSUemAiQkgR8r1DHdHsU19rgRdBVhVaykwfG",
+   "token": "DbK1BDNKpaDkweFtQC6Aovxw4LpcyVrSgMyeRVhsBQJC",
+   "name": "\u559c\u7f8a\u7f8a / SOL",
+   "dex": "meteora-dbc",
+   "created": "2027-01-02T07:39:04Z",
+   "price": 2.057278804609677e-07,
+   "liq": 233.3316,
+   "fdv": 237.4146622,
+   "vol_m5": 30.6230759632,
+   "vol_h1": 30.6230759632,
+   "pc_m5": -0.006,
+   "pc_h1": -0.006,
+   "buys_m5": 2,
+   "sells_m5": 1,
+   "buyers_m5": 2,
+   "sellers_m5": 1,
+   "buyers_h1": 2,
+   "sellers_h1": 1
+  }
+ },
+ "GGzHmuDqAa53dq1gSpKjXgsVzTqxbf81dLDsRB5CyGHt": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1826.5059,
+  "snap": {
+   "pool": "GGzHmuDqAa53dq1gSpKjXgsVzTqxbf81dLDsRB5CyGHt",
+   "token": "4CNfgi9b8ZSZAQ6h6Xoo2hcttqDuqC6ixDxiHrp1nBz2",
+   "name": "GROKBOY / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:39:03Z",
+   "price": 5.214815582710586e-05,
+   "liq": 1826.5059,
+   "fdv": 52148.15583,
+   "vol_m5": 3060.4353488638,
+   "vol_h1": 3060.4353488638,
+   "pc_m5": 121.505,
+   "pc_h1": 121.505,
+   "buys_m5": 65,
+   "sells_m5": 69,
+   "buyers_m5": 57,
+   "sellers_m5": 53,
+   "buyers_h1": 57,
+   "sellers_h1": 53
+  }
+ },
+ "EBNamkpTD7iFBpHsUNNA35gBNQ1Ts4UfdU7pq16jvN55": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1119.8534,
+  "snap": {
+   "pool": "EBNamkpTD7iFBpHsUNNA35gBNQ1Ts4UfdU7pq16jvN55",
+   "token": "FfphQXDvfAREzo5yAXtGzvtiQgHcKvprPLnZmd2mpump",
+   "name": "$BWIZ / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:39:01Z",
+   "price": 1.453364328113159e-06,
+   "liq": 1119.8534,
+   "fdv": 2906.728656,
+   "vol_m5": 321.3540356774,
+   "vol_h1": 321.3540356774,
+   "pc_m5": -12.138,
+   "pc_h1": -12.138,
+   "buys_m5": 17,
+   "sells_m5": 13,
+   "buyers_m5": 4,
+   "sellers_m5": 4,
+   "buyers_h1": 4,
+   "sellers_h1": 4
+  }
+ },
+ "BoKMVZfYAHexuFTEQGovLo857jHNRKMv28Kf45EP7KU2": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 157.6666,
+  "snap": {
+   "pool": "BoKMVZfYAHexuFTEQGovLo857jHNRKMv28Kf45EP7KU2",
+   "token": "A2LSVoxacyyp5ANDTMQ2Usr3E2nYib3VhdyY8khgLjDY",
+   "name": "spotted / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:58Z",
+   "price": 1.2892240327455075e-07,
+   "liq": 157.6666,
+   "fdv": 257.8448066,
+   "vol_m5": 268.3919218728,
+   "vol_h1": 268.3919218728,
+   "pc_m5": -91.971,
+   "pc_h1": -91.971,
+   "buys_m5": 50,
+   "sells_m5": 46,
+   "buyers_m5": 7,
+   "sellers_m5": 7,
+   "buyers_h1": 7,
+   "sellers_h1": 7
+  }
+ },
+ "GnF5AjNjTtUCQbUwReircs3FHJjc53TsytvNh87WTHrp": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1612.8669,
+  "snap": {
+   "pool": "GnF5AjNjTtUCQbUwReircs3FHJjc53TsytvNh87WTHrp",
+   "token": "6kfPnbVMN2sCayyTETXML8FEek6HTR5BgWtkkbNfpump",
+   "name": "PUMP / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:53Z",
+   "price": 2.1824488837758377e-06,
+   "liq": 1612.8669,
+   "fdv": 2074.913971,
+   "vol_m5": 1248.7668845803,
+   "vol_h1": 1248.7668845803,
+   "pc_m5": -13.382,
+   "pc_h1": -13.382,
+   "buys_m5": 22,
+   "sells_m5": 12,
+   "buyers_m5": 22,
+   "sellers_m5": 12,
+   "buyers_h1": 22,
+   "sellers_h1": 12
+  }
+ },
+ "AUccK4cBL7M7ZyTcRfLdAoBUBcfWh4RiQEBS5wd2SfUc": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 3265.3024,
+  "snap": {
+   "pool": "AUccK4cBL7M7ZyTcRfLdAoBUBcfWh4RiQEBS5wd2SfUc",
+   "token": "8REeeuTEFXjdPT55CGVZ26xpjxqZtmZF3oVAVMn2pump",
+   "name": "bang / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:51Z",
+   "price": 4.1911815469431606e-06,
+   "liq": 3265.3024,
+   "fdv": 8382.363094,
+   "vol_m5": 290.8767109845,
+   "vol_h1": 290.8767109845,
+   "pc_m5": 160.836,
+   "pc_h1": 160.836,
+   "buys_m5": 63,
+   "sells_m5": 41,
+   "buyers_m5": 12,
+   "sellers_m5": 12,
+   "buyers_h1": 12,
+   "sellers_h1": 12
+  }
+ },
+ "AQAKENr6CE52msYG8cHqSuWVujnfHW39Lc662bcJtH7H": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 1043.0493,
+  "snap": {
+   "pool": "AQAKENr6CE52msYG8cHqSuWVujnfHW39Lc662bcJtH7H",
+   "token": "3eCK8JPpDcq8BgdtLBUzesx6DNKuW1SRXspFEaovpump",
+   "name": "SAVPIR / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:50Z",
+   "price": 1.0665376335692471e-06,
+   "liq": 1043.0493,
+   "fdv": 1923.5273308,
+   "vol_m5": 39.8403520396,
+   "vol_h1": 39.8403520396,
+   "pc_m5": -40.228,
+   "pc_h1": -40.228,
+   "buys_m5": 54,
+   "sells_m5": 45,
+   "buyers_m5": 2,
+   "sellers_m5": 2,
+   "buyers_h1": 2,
+   "sellers_h1": 2
+  }
+ },
+ "4bnJXRJWnWdyzRTLic7tboYLaRjcNwidSP2P3H3d175U": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 113.9939,
+  "snap": {
+   "pool": "4bnJXRJWnWdyzRTLic7tboYLaRjcNwidSP2P3H3d175U",
+   "token": "xD1nu2A8KgcmzssZFrmq299NaKh5P1HJXWsTFaPY4Hk",
+   "name": "MONKEYKING / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:49Z",
+   "price": 9.316310552368427e-08,
+   "liq": 113.9939,
+   "fdv": 186.32621104,
+   "vol_m5": 300.0578438363,
+   "vol_h1": 300.0578438363,
+   "pc_m5": -94.198,
+   "pc_h1": -94.198,
+   "buys_m5": 70,
+   "sells_m5": 68,
+   "buyers_m5": 12,
+   "sellers_m5": 11,
+   "buyers_h1": 12,
+   "sellers_h1": 11
+  }
+ },
+ "2RUbCrUjgyffgoGfpf2SWygdbbGTQt5byRJLd9NL1rff": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 1321.8383,
+  "snap": {
+   "pool": "2RUbCrUjgyffgoGfpf2SWygdbbGTQt5byRJLd9NL1rff",
+   "token": "J8a9piN7WBUvWd73uZeah9wxegfcZbMMKA71mMMdpump",
+   "name": "MOAB \ud83d\udca5 / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:49Z",
+   "price": 1.6670340146624793e-06,
+   "liq": 1321.8383,
+   "fdv": 1666.69002,
+   "vol_m5": 34.7323240881,
+   "vol_h1": 34.7323240881,
+   "pc_m5": 2.997,
+   "pc_h1": 2.997,
+   "buys_m5": 9,
+   "sells_m5": 0,
+   "buyers_m5": 2,
+   "sellers_m5": 0,
+   "buyers_h1": 2,
+   "sellers_h1": 0
+  }
+ },
+ "GacgjhNcK77rWf1t34x6a15DVvQe8s5ZuYhymVx1TWUi": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 0.2407,
+  "snap": {
+   "pool": "GacgjhNcK77rWf1t34x6a15DVvQe8s5ZuYhymVx1TWUi",
+   "token": "FWCzr5oQiSAUpJ8v8QQR2xs2UBZyvYq9KGAmaASkBUmH",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:38:40Z",
+   "price": 5.185960799585882e-05,
+   "liq": 0.2407,
+   "fdv": 51859.608,
+   "vol_m5": 0.1470001293,
+   "vol_h1": 0.1470001293,
+   "pc_m5": 91.587,
+   "pc_h1": 91.587,
+   "buys_m5": 13,
+   "sells_m5": 3,
+   "buyers_m5": 9,
+   "sellers_m5": 3,
+   "buyers_h1": 9,
+   "sellers_h1": 3
+  }
+ },
+ "8qY5rv6wUK5NUq8MicJcyaXKZz2kiAv4kik6cYHhc7WE": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 14985.0445,
+  "snap": {
+   "pool": "8qY5rv6wUK5NUq8MicJcyaXKZz2kiAv4kik6cYHhc7WE",
+   "token": "FWCzr5oQiSAUpJ8v8QQR2xs2UBZyvYq9KGAmaASkBUmH",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:38:40Z",
+   "price": 5.3733599897386393e-05,
+   "liq": 14985.0445,
+   "fdv": 54536.44118,
+   "vol_m5": 13135.2921119931,
+   "vol_h1": 13135.2921119931,
+   "pc_m5": 86.995,
+   "pc_h1": 86.995,
+   "buys_m5": 138,
+   "sells_m5": 154,
+   "buyers_m5": 129,
+   "sellers_m5": 72,
+   "buyers_h1": 129,
+   "sellers_h1": 72
+  }
+ },
+ "4g1ctCe27A51gu9sFCauv7yueA4yyv8jebxUu2t8Hgaj": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 794.7031,
+  "snap": {
+   "pool": "4g1ctCe27A51gu9sFCauv7yueA4yyv8jebxUu2t8Hgaj",
+   "token": "GuH8VC3V5647XpkvLW8wwNXMysqyXcx8kvEokwE9tSkW",
+   "name": "DkmP / CHUNKYBOY",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:38:40Z",
+   "price": 9.688524166717009e-07,
+   "liq": 794.7031,
+   "fdv": 957.8258181,
+   "vol_m5": 499.4630197123,
+   "vol_h1": 499.4630197123,
+   "pc_m5": -17.551,
+   "pc_h1": -17.551,
+   "buys_m5": 10,
+   "sells_m5": 6,
+   "buyers_m5": 1,
+   "sellers_m5": 1,
+   "buyers_h1": 1,
+   "sellers_h1": 1
+  }
+ },
+ "DTqrKThx6g7Nz6YXZFkgKKCVYex1dxibxEhAwRmqVV3j": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 0,
+  "snap": {
+   "pool": "DTqrKThx6g7Nz6YXZFkgKKCVYex1dxibxEhAwRmqVV3j",
+   "token": "FWCzr5oQiSAUpJ8v8QQR2xs2UBZyvYq9KGAmaASkBUmH",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "meteora-dbc",
+   "created": "2027-01-02T07:38:40Z",
+   "price": 2.5850673307980397e-11,
+   "liq": 0.0,
+   "fdv": 0.02585067331,
+   "vol_m5": 0.005144340887,
+   "vol_h1": 0.005144340887,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 1,
+   "sells_m5": 0,
+   "buyers_m5": 1,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "Azzso2QWoRsLUvDLZfcxbi1AJRmvHkYmcuUvd4kHkisQ": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 81.2%",
+  "liq_max": 152660.8968,
+  "snap": {
+   "pool": "Azzso2QWoRsLUvDLZfcxbi1AJRmvHkYmcuUvd4kHkisQ",
+   "token": "2DunC7MASvdSqZ19pEbKXJKfFeMM2kHiYDjdvAF3WSZ4",
+   "name": "Peace / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T04:57:11Z",
+   "price": 0.00019105452098224705,
+   "liq": 152660.8968,
+   "fdv": 191041.1464,
+   "vol_m5": 264943.952379465,
+   "vol_h1": 3112882.72606091,
+   "pc_m5": 2.893,
+   "pc_h1": 49.734,
+   "buys_m5": 544,
+   "sells_m5": 242,
+   "buyers_m5": 322,
+   "sellers_m5": 20,
+   "buyers_h1": 2677,
+   "sellers_h1": 22
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "81.2%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$152,661 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "165m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 94,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 0.25,
+    "gt_score": 76.36363636363636
+   },
+   "red": "Top 10: 81.2%"
+  }
+ },
+ "5Q9CCdi6vFGcH8mLobUCYDhA1QpVmLe3FykXKD3jCoHC": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "never met liquidity/volume",
+  "liq_max": 14804.8592,
+  "snap": {
+   "pool": "5Q9CCdi6vFGcH8mLobUCYDhA1QpVmLe3FykXKD3jCoHC",
+   "token": "6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump",
+   "name": "Hemmy / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-01T20:09:19Z",
+   "price": 4.871763790471691e-05,
+   "liq": 14804.8592,
+   "fdv": 48229.3182636449,
+   "vol_m5": 256.6215206663,
+   "vol_h1": 13527.5451099721,
+   "pc_m5": -4.366,
+   "pc_h1": 0.166,
+   "buys_m5": 10,
+   "sells_m5": 16,
+   "buyers_m5": 6,
+   "sellers_m5": 7,
+   "buyers_h1": 105,
+   "sellers_h1": 120
+  }
+ },
+ "8djpmqey4ZcuK6P1zcKzpmr2zvUHqdruAFRt9EDePPwH": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "room full",
+  "liq_max": 0,
+  "snap": {
+   "pool": "8djpmqey4ZcuK6P1zcKzpmr2zvUHqdruAFRt9EDePPwH",
+   "token": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
+   "name": "IPG / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T06:19:46Z",
+   "price": 2.362687463128995e-05,
+   "liq": 0.0,
+   "fdv": 23432.1852862347,
+   "vol_m5": 0.0,
+   "vol_h1": 0.0,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "buyers_m5": 0,
+   "sellers_m5": 0,
+   "buyers_h1": 0,
+   "sellers_h1": 0
+  }
+ },
+ "AwFeGX27cNYZYEX1tEqkcSSuYpwsmz9mm7GWUy5JynEA": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 11246.8104,
+  "snap": {
+   "pool": "AwFeGX27cNYZYEX1tEqkcSSuYpwsmz9mm7GWUy5JynEA",
+   "token": "DkmPSdAMACtJK4qY5oupgpsZqhgoPHjvUPD2bPbYpump",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:11:32Z",
+   "price": 3.706559616748946e-05,
+   "liq": 11246.8104,
+   "fdv": 38612.62901,
+   "vol_m5": 72100.1095748422,
+   "vol_h1": 325022.863628133,
+   "pc_m5": -51.553,
+   "pc_h1": 70.414,
+   "buys_m5": 1989,
+   "sells_m5": 2231,
+   "buyers_m5": 494,
+   "sellers_m5": 508,
+   "buyers_h1": 1591,
+   "sellers_h1": 1259
+  }
+ },
+ "ejSC6gc1qMpx3ZieWszUVpx1zJ8Z8PxbHVbsBwuocZk": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 97.3%",
+  "liq_max": 147078.7339,
+  "snap": {
+   "pool": "ejSC6gc1qMpx3ZieWszUVpx1zJ8Z8PxbHVbsBwuocZk",
+   "token": "5yXUsz9mxnmhbohirxfG8ukTeNWNbHq8hANmmuCUgstK",
+   "name": "Mango / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T06:43:42Z",
+   "price": 8.168261088652892e-05,
+   "liq": 147078.7339,
+   "fdv": 81685.9539,
+   "vol_m5": 411779.396724422,
+   "vol_h1": 3569623.12528161,
+   "pc_m5": 1.208,
+   "pc_h1": 26.979,
+   "buys_m5": 671,
+   "sells_m5": 441,
+   "buyers_m5": 173,
+   "sellers_m5": 20,
+   "buyers_h1": 1700,
+   "sellers_h1": 24
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "97.3%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$147,079 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "58m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 97,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 0.13,
+    "gt_score": 81.03896103896105
+   },
+   "red": "Top 10: 97.3%"
+  }
+ },
+ "EbqXvGont41SC89KpqX5e6XAU5Cd2HgA2236RZAEdDGE": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 3336.4143,
+  "snap": {
+   "pool": "EbqXvGont41SC89KpqX5e6XAU5Cd2HgA2236RZAEdDGE",
+   "token": "CoCzEGvjN4Qp8j7bT9evpm7ApHJnAQKURdnDzLCapump",
+   "name": "Family / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T05:23:59Z",
+   "price": 6.308135134190496e-06,
+   "liq": 3336.4143,
+   "fdv": 6308.1238537953,
+   "vol_m5": 3253.0639574969,
+   "vol_h1": 15207.0914066382,
+   "pc_m5": -6.778,
+   "pc_h1": 181.39,
+   "buys_m5": 99,
+   "sells_m5": 52,
+   "buyers_m5": 45,
+   "sellers_m5": 45,
+   "buyers_h1": 177,
+   "sellers_h1": 145
+  }
+ },
+ "B4t9EpQ7REivEyuHanAZeWCaKRL9PsNgpNWyd74KuotT": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 94.4%",
+  "liq_max": 23494.2299,
+  "snap": {
+   "pool": "B4t9EpQ7REivEyuHanAZeWCaKRL9PsNgpNWyd74KuotT",
+   "token": "5VZAtHGpWNjpEACm2zcAbAEmCUPVGxXhxNNBaZRyBTDo",
+   "name": "OUTCOME / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:07:15Z",
+   "price": 0.00011749547918483215,
+   "liq": 23494.2299,
+   "fdv": 116792.7855,
+   "vol_m5": 110070.671022051,
+   "vol_h1": 751167.658665027,
+   "pc_m5": -6.668,
+   "pc_h1": 270.627,
+   "buys_m5": 386,
+   "sells_m5": 539,
+   "buyers_m5": 110,
+   "sellers_m5": 110,
+   "buyers_h1": 298,
+   "sellers_h1": 121
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "94.4%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$23,494 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "35m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 75,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 1.0,
+    "gt_score": 68.31168831168831
+   },
+   "red": "Top 10: 94.4%"
+  }
+ },
+ "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "passed",
+  "reason": null,
+  "liq_max": 36933.0563,
+  "snap": {
+   "pool": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
+   "token": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+   "name": "Willow / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T03:48:55Z",
+   "price": 0.00029304075928913265,
+   "liq": 36933.0563,
+   "fdv": 293193.1544,
+   "vol_m5": 28519.2640596355,
+   "vol_h1": 259426.618990429,
+   "pc_m5": -10.883,
+   "pc_h1": -4.64,
+   "buys_m5": 405,
+   "sells_m5": 426,
+   "buyers_m5": 166,
+   "sellers_m5": 143,
+   "buyers_h1": 1048,
+   "sellers_h1": 987
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     true,
+     "23.0%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$36,933 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "234m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 100,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 0.0,
+    "gt_score": 69.35064935064935
+   },
+   "red": null
+  }
+ },
+ "AN1UETWxtgBUjeoeuicb9SeV39ETqCcp44V1NBt9Fzg": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 0.00204033718304111,
+  "snap": {
+   "pool": "AN1UETWxtgBUjeoeuicb9SeV39ETqCcp44V1NBt9Fzg",
+   "token": "9U4bsyGSCBirL8SwUF3GsVpYs9JbjhyiW3VQ1HMtyng9",
+   "name": "RABBIT / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:26:54Z",
+   "price": 7.253805436347466e-05,
+   "liq": 0.00204033718304111,
+   "fdv": 72538.05436,
+   "vol_m5": 0.0,
+   "vol_h1": 251337.844171295,
+   "pc_m5": 0.0,
+   "pc_h1": 99.658,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "buyers_m5": 0,
+   "sellers_m5": 0,
+   "buyers_h1": 576,
+   "sellers_h1": 121
+  }
+ },
+ "7HJ233AY3NTswxBmb6qPWcknjJgoVTuNBXXRRDZ8TpWX": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 8482.7443,
+  "snap": {
+   "pool": "7HJ233AY3NTswxBmb6qPWcknjJgoVTuNBXXRRDZ8TpWX",
+   "token": "93gGz14Jy3gJxaqVvP7483oDVvC3mvK39XEF93p9pump",
+   "name": "QIXIA / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:17:25Z",
+   "price": 1.979662268539789e-05,
+   "liq": 8482.7443,
+   "fdv": 19477.51641,
+   "vol_m5": 29557.6533827744,
+   "vol_h1": 112678.221231437,
+   "pc_m5": -63.608,
+   "pc_h1": -3.435,
+   "buys_m5": 828,
+   "sells_m5": 938,
+   "buyers_m5": 264,
+   "sellers_m5": 249,
+   "buyers_h1": 694,
+   "sellers_h1": 593
+  }
+ },
+ "4qp48KpL1gPHHjwMSnJD9BiE8Ar4HWWxKRkW1gPkJXu9": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 28.1%",
+  "liq_max": 15248.232,
+  "snap": {
+   "pool": "4qp48KpL1gPHHjwMSnJD9BiE8Ar4HWWxKRkW1gPkJXu9",
+   "token": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+   "name": "GROKBOY / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T05:29:24Z",
+   "price": 5.3061056148480836e-05,
+   "liq": 15248.232,
+   "fdv": 52458.6905590885,
+   "vol_m5": 15766.283958636,
+   "vol_h1": 278579.885569138,
+   "pc_m5": 12.868,
+   "pc_h1": -60.023,
+   "buys_m5": 538,
+   "sells_m5": 644,
+   "buyers_m5": 187,
+   "sellers_m5": 184,
+   "buyers_h1": 1276,
+   "sellers_h1": 1301
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "28.1%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$15,248 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "133m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 88,
+   "parts": {
+    "alive": 1.0,
+    "organic": 0.5,
+    "flush": 1.0,
+    "chase": 0.0,
+    "gt_score": 47.249902597402595
+   },
+   "red": "Top 10: 28.1%"
+  }
+ },
+ "GynGSxmtLzLrCkc7zGf7SxRASsEPd5xxbMfKuZtXcDxm": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 10055.9422,
+  "snap": {
+   "pool": "GynGSxmtLzLrCkc7zGf7SxRASsEPd5xxbMfKuZtXcDxm",
+   "token": "3D6GuSeiMBVPvQbWgETDsDdoEit5NCy8phdPTCsEWakY",
+   "name": "GROKBOY / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:36:31Z",
+   "price": 3.0012699684554293e-05,
+   "liq": 10055.9422,
+   "fdv": 30288.9938765464,
+   "vol_m5": 4213.5507192143,
+   "vol_h1": 4213.5507192143,
+   "pc_m5": 3.248,
+   "pc_h1": 3.248,
+   "buys_m5": 969,
+   "sells_m5": 813,
+   "buyers_m5": 537,
+   "sellers_m5": 463,
+   "buyers_h1": 537,
+   "sellers_h1": 463
+  }
+ },
+ "GsBL4AfYMtPCQpdFEvuRnSUGFwHqSRCZgMDVAo3Wdq72": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 96.7%",
+  "liq_max": 120381.8191,
+  "snap": {
+   "pool": "GsBL4AfYMtPCQpdFEvuRnSUGFwHqSRCZgMDVAo3Wdq72",
+   "token": "9a2NaFpAVUjjyANKqzMPEtkrsShpND7ig9Z3jK9iF2au",
+   "name": "P27 / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T06:31:27Z",
+   "price": 8.424038723778526e-05,
+   "liq": 120381.8191,
+   "fdv": 83758.34789,
+   "vol_m5": 304635.663169647,
+   "vol_h1": 3526673.58907697,
+   "pc_m5": 3.48,
+   "pc_h1": 50.724,
+   "buys_m5": 845,
+   "sells_m5": 460,
+   "buyers_m5": 369,
+   "sellers_m5": 10,
+   "buyers_h1": 2022,
+   "sellers_h1": 15
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "96.7%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$120,382 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "71m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 94,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 0.25,
+    "gt_score": 73.9201948051948
+   },
+   "red": "Top 10: 96.7%"
+  }
+ },
+ "A88ShWXXE6UGs17duVfdCxHchoqoUvaJGfuSvbtsu1k": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "never met liquidity/volume",
+  "liq_max": 1479.1268,
+  "snap": {
+   "pool": "A88ShWXXE6UGs17duVfdCxHchoqoUvaJGfuSvbtsu1k",
+   "token": "tE4yN4ETeHN8Pvv6FsyBwbH3ZvHNYk3YypwcAmDpump",
+   "name": "MDNS / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T00:03:15Z",
+   "price": 1.8849815788936287e-06,
+   "liq": 1479.1268,
+   "fdv": 1884.981579,
+   "vol_m5": 0.0,
+   "vol_h1": 3.602197214,
+   "pc_m5": 0.0,
+   "pc_h1": 0.0,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "buyers_m5": 0,
+   "sellers_m5": 0,
+   "buyers_h1": 1,
+   "sellers_h1": 0
+  }
+ },
+ "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 28732.8149,
+  "snap": {
+   "pool": "GGWswR4GS9ywAPwRggVTpH1fwyh955KtzCa7DuA2J1sB",
+   "token": "E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump",
+   "name": "SX3 / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-01T18:02:17Z",
+   "price": 0.00020307005155224844,
+   "liq": 28732.8149,
+   "fdv": 201599.638604303,
+   "vol_m5": 764.0347043385,
+   "vol_h1": 10837.4740565555,
+   "pc_m5": -0.001,
+   "pc_h1": 0.318,
+   "buys_m5": 41,
+   "sells_m5": 19,
+   "buyers_m5": 19,
+   "sellers_m5": 19,
+   "buyers_h1": 251,
+   "sellers_h1": 233
+  }
+ },
+ "2adK1bSbDFAFku6Uxk5G7X6c5MQXgAwMdjFvUxx7UYBM": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 0.3152,
+  "snap": {
+   "pool": "2adK1bSbDFAFku6Uxk5G7X6c5MQXgAwMdjFvUxx7UYBM",
+   "token": "9iXezHKPndkbNo8GsbPsXbonoFt72RaUEE9d3h9wwyi7",
+   "name": "ACN / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:34:55Z",
+   "price": 4.014602233674336e-08,
+   "liq": 0.3152,
+   "fdv": 40.14602234,
+   "vol_m5": 94221.4504530432,
+   "vol_h1": 94221.7126673793,
+   "pc_m5": -99.328,
+   "pc_h1": -99.32,
+   "buys_m5": 475,
+   "sells_m5": 260,
+   "buyers_m5": 329,
+   "sellers_m5": 47,
+   "buyers_h1": 333,
+   "sellers_h1": 47
+  }
+ },
+ "4qCNBrE6bVrYSSf9u6kJsWyoEDRsDfHYJtAjKC6Fmr5Q": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 17554.0852,
+  "snap": {
+   "pool": "4qCNBrE6bVrYSSf9u6kJsWyoEDRsDfHYJtAjKC6Fmr5Q",
+   "token": "5tbtk81KjQ6ykrkghAbmx42u73zAXTm3W1TTR5wPJ6g8",
+   "name": "ACN / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:38:27Z",
+   "price": 8.708019370045867e-05,
+   "liq": 17554.0852,
+   "fdv": 81828.24499,
+   "vol_m5": 81331.768528896,
+   "vol_h1": 81331.768528896,
+   "pc_m5": 169.823,
+   "pc_h1": 169.823,
+   "buys_m5": 617,
+   "sells_m5": 498,
+   "buyers_m5": 263,
+   "sellers_m5": 98,
+   "buyers_h1": 263,
+   "sellers_h1": 98
+  }
+ },
+ "4yi8bzdFPPVqEGCWwVfdCYLwd78pRVfXUrh7hPMTzvh": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 30527.5678,
+  "snap": {
+   "pool": "4yi8bzdFPPVqEGCWwVfdCYLwd78pRVfXUrh7hPMTzvh",
+   "token": "2h9SMTsvVJLbRxVuHXf38Fb4J34yhP3cARkscMgMfKst",
+   "name": "Xiaogui / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:35:11Z",
+   "price": 2.0634702569489076e-05,
+   "liq": 30527.5678,
+   "fdv": 19815.47201,
+   "vol_m5": 234986.201929221,
+   "vol_h1": 234986.201929221,
+   "pc_m5": 65.175,
+   "pc_h1": 65.175,
+   "buys_m5": 1168,
+   "sells_m5": 612,
+   "buyers_m5": 646,
+   "sellers_m5": 108,
+   "buyers_h1": 646,
+   "sellers_h1": 108
+  }
+ },
+ "HuEm857w2J8WY4At9RqPKdHizWSVQ5ctMvYPz2429uMC": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 15140.2173,
+  "snap": {
+   "pool": "HuEm857w2J8WY4At9RqPKdHizWSVQ5ctMvYPz2429uMC",
+   "token": "9xL9vgUPvXVMja2KYp3tXt7dnGXBFasHRJ5qBeEB95XE",
+   "name": "B / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:36:59Z",
+   "price": 1.0086722987684531e-05,
+   "liq": 15140.2173,
+   "fdv": 10147.22668,
+   "vol_m5": 127533.685102837,
+   "vol_h1": 127533.685102837,
+   "pc_m5": 58.038,
+   "pc_h1": 58.038,
+   "buys_m5": 557,
+   "sells_m5": 396,
+   "buyers_m5": 355,
+   "sellers_m5": 91,
+   "buyers_h1": 355,
+   "sellers_h1": 91
+  }
+ },
+ "BL59KarsHKRLdEXYi4dnuKSUFsEuPz9x5z17JsaXHP3D": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "rejected",
+  "reason": "Top 10: 90.6%",
+  "liq_max": 169147.2581,
+  "snap": {
+   "pool": "BL59KarsHKRLdEXYi4dnuKSUFsEuPz9x5z17JsaXHP3D",
+   "token": "Defd1EA3Sh3apsih6a5cef5pGYR8ADRk46zw2RSZzrmc",
+   "name": "P27 / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T04:16:37Z",
+   "price": 0.0001029076902117317,
+   "liq": 169147.2581,
+   "fdv": 102907.8009,
+   "vol_m5": 378240.385186589,
+   "vol_h1": 5067952.05194972,
+   "pc_m5": 0.769,
+   "pc_h1": 18.558,
+   "buys_m5": 536,
+   "sells_m5": 288,
+   "buyers_m5": 202,
+   "sellers_m5": 10,
+   "buyers_h1": 1265,
+   "sellers_h1": 12
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     false,
+     "90.6%"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$169,147 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "205m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 98,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 0.09,
+    "gt_score": 80.25974025974025
+   },
+   "red": "Top 10: 90.6%"
+  }
+ },
+ "4DNxSi3haDsmmE2YawtVmPPfg1ywqFLbfYf6ATWYnNBR": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "passed",
+  "reason": null,
+  "liq_max": 26896.8162,
+  "snap": {
+   "pool": "4DNxSi3haDsmmE2YawtVmPPfg1ywqFLbfYf6ATWYnNBR",
+   "token": "6GTSP3uTxbjsZN7KgFhmA3WnoGgxSMuMzYDeegeYRxLe",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:16:22Z",
+   "price": 0.00030519304412533635,
+   "liq": 26896.8162,
+   "fdv": 297751.6851,
+   "vol_m5": 124389.207801581,
+   "vol_h1": 533687.268484314,
+   "pc_m5": 84.735,
+   "pc_h1": 931.713,
+   "buys_m5": 814,
+   "sells_m5": 845,
+   "buyers_m5": 103,
+   "sellers_m5": 102,
+   "buyers_h1": 1130,
+   "sellers_h1": 125
+  },
+  "audit": {
+   "layers": [
+    [
+     1,
+     "Authorities",
+     true,
+     "Revoked"
+    ],
+    [
+     2,
+     "Dev wallet",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     3,
+     "Dev history",
+     null,
+     "n/a (free data)"
+    ],
+    [
+     4,
+     "Top 10",
+     null,
+     "no data"
+    ],
+    [
+     5,
+     "Liquidity",
+     true,
+     "$26,897 (-0% vs peak)"
+    ],
+    [
+     6,
+     "Pool age",
+     true,
+     "26m"
+    ],
+    [
+     7,
+     "Honeypot",
+     null,
+     "unknown"
+    ],
+    [
+     8,
+     "Delegations",
+     null,
+     "n/a (free data)"
+    ]
+   ],
+   "score": 75,
+   "parts": {
+    "alive": 1.0,
+    "organic": 1.0,
+    "flush": 1.0,
+    "chase": 1.0,
+    "gt_score": 53.090909090909086
+   },
+   "red": null
+  }
+ },
+ "Gowo3ZkCtV2c99EtnmRfwGoUzQLWQcizv2WfEYGYM12K": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 4699.6443,
+  "snap": {
+   "pool": "Gowo3ZkCtV2c99EtnmRfwGoUzQLWQcizv2WfEYGYM12K",
+   "token": "8rJoznxruTrom1pTkNKbGkfUZoVvFvV3ckFTuYutpump",
+   "name": "NannoTane / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:25:43Z",
+   "price": 1.6935063436263468e-05,
+   "liq": 4699.6443,
+   "fdv": 17020.24207,
+   "vol_m5": 31062.8084387764,
+   "vol_h1": 32961.3872484409,
+   "pc_m5": 422.224,
+   "pc_h1": 953.725,
+   "buys_m5": 459,
+   "sells_m5": 333,
+   "buyers_m5": 275,
+   "sellers_m5": 159,
+   "buyers_h1": 296,
+   "sellers_h1": 175
+  }
+ },
+ "HJ6G4JDExiGknM7KpxHyS2DcRTXuPU4HEdND62ymtvq7": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 1423.7292,
+  "snap": {
+   "pool": "HJ6G4JDExiGknM7KpxHyS2DcRTXuPU4HEdND62ymtvq7",
+   "token": "BBUtGAHkxxVndAocxywuCabxkLrnQkuf6RK9SSQNpump",
+   "name": "DNA / SOL",
+   "dex": "pump-fun",
+   "created": "2027-01-02T07:35:03Z",
+   "price": 1.8040286319810012e-06,
+   "liq": 1423.7292,
+   "fdv": 1804.028632,
+   "vol_m5": 25557.508230581,
+   "vol_h1": 25557.508230581,
+   "pc_m5": -72.903,
+   "pc_h1": -72.903,
+   "buys_m5": 295,
+   "sells_m5": 329,
+   "buyers_m5": 193,
+   "sellers_m5": 184,
+   "buyers_h1": 193,
+   "sellers_h1": 184
+  }
+ },
+ "DizzjV8PvFuM6YjTKZREd16cqS5v5LS4rqTvcoKPGdCx": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 26775.4868,
+  "snap": {
+   "pool": "DizzjV8PvFuM6YjTKZREd16cqS5v5LS4rqTvcoKPGdCx",
+   "token": "HRJ4bdUzEjm6ewJhFojfUZbrRp8WVEiqposWycD6gMZc",
+   "name": "CHUNKYBOY / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:25:04Z",
+   "price": 1.5830786661663987e-05,
+   "liq": 26775.4868,
+   "fdv": 15830.78666,
+   "vol_m5": 0.0,
+   "vol_h1": 217079.532508208,
+   "pc_m5": 0.0,
+   "pc_h1": 38.174,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "buyers_m5": 0,
+   "sellers_m5": 0,
+   "buyers_h1": 827,
+   "sellers_h1": 111
+  }
+ },
+ "3dnHm8YpAFCWvRC22CwepMNUV8xXmDzQmge7vt4BYrTQ": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 4.70465637683162e-05,
+  "snap": {
+   "pool": "3dnHm8YpAFCWvRC22CwepMNUV8xXmDzQmge7vt4BYrTQ",
+   "token": "DVTSUKvbYeG9xC5pzV3CcCcCdXvc1RhYg9LRatmvUpfa",
+   "name": "Rabbit / SOL",
+   "dex": "meteora-damm-v2",
+   "created": "2027-01-02T07:27:55Z",
+   "price": 2.1972402943954122e-05,
+   "liq": 4.70465637683162e-05,
+   "fdv": 21972.40294,
+   "vol_m5": 0.0,
+   "vol_h1": 270470.720038154,
+   "pc_m5": 0.0,
+   "pc_h1": 82.384,
+   "buys_m5": 0,
+   "sells_m5": 0,
+   "buyers_m5": 0,
+   "sellers_m5": 0,
+   "buyers_h1": 702,
+   "sellers_h1": 71
+  }
+ },
+ "D2NAWFuLdsSd3zFG6qVGmpL3goPt6rJD9YLKve1eVLVa": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "never met liquidity/volume",
+  "liq_max": 11215.9769,
+  "snap": {
+   "pool": "D2NAWFuLdsSd3zFG6qVGmpL3goPt6rJD9YLKve1eVLVa",
+   "token": "H3FH4rThQxTukzh9LDHqRtVQpbmohJ72twfMSyLvpump",
+   "name": "\u9f50\u590f / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-01T08:40:05Z",
+   "price": 3.49133656355645e-05,
+   "liq": 11215.9769,
+   "fdv": 34913.36564,
+   "vol_m5": 11999.7357551652,
+   "vol_h1": 25476.6784069626,
+   "pc_m5": -36.432,
+   "pc_h1": -43.434,
+   "buys_m5": 249,
+   "sells_m5": 329,
+   "buyers_m5": 77,
+   "sellers_m5": 77,
+   "buyers_h1": 142,
+   "sellers_h1": 140
+  }
+ },
+ "5MxCkTvGB6Kgc85M7Kt35ZPJZW1odLE3Ss1jQQ99LB7B": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 22711.2803,
+  "snap": {
+   "pool": "5MxCkTvGB6Kgc85M7Kt35ZPJZW1odLE3Ss1jQQ99LB7B",
+   "token": "5jpHREKCW9yVYtC3yH5YQfHNLviGz8r8YPREjJxrjpX7",
+   "name": "Rabbit / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:31:49Z",
+   "price": 1.3205818708946295e-05,
+   "liq": 22711.2803,
+   "fdv": 13171.83097,
+   "vol_m5": 15321.6563290944,
+   "vol_h1": 23451.5669721497,
+   "pc_m5": 20.256,
+   "pc_h1": 35.484,
+   "buys_m5": 600,
+   "sells_m5": 138,
+   "buyers_m5": 538,
+   "sellers_m5": 71,
+   "buyers_h1": 813,
+   "sellers_h1": 84
+  }
+ },
+ "9YYgZT83sGL78kF4cjXDkBGmYYZ4SaycoBfcXTk2UFpd": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 190857.6089,
+  "snap": {
+   "pool": "9YYgZT83sGL78kF4cjXDkBGmYYZ4SaycoBfcXTk2UFpd",
+   "token": "UPbnDbiQXM39ZKdWc7UpgR2yErxZY8rUwdubn89pump",
+   "name": "DOR / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T04:14:02Z",
+   "price": 0.1237328143740787,
+   "liq": 190857.6089,
+   "fdv": 123654541.354562,
+   "vol_m5": 15792.4210946077,
+   "vol_h1": 165175.391366806,
+   "pc_m5": -0.531,
+   "pc_h1": 1.101,
+   "buys_m5": 316,
+   "sells_m5": 230,
+   "buyers_m5": 125,
+   "sellers_m5": 68,
+   "buyers_h1": 1170,
+   "sellers_h1": 563
+  }
+ },
+ "9d3pdVJGPc21YLJN1qzLyHNHWwcVrMPRS7xW51aYdQhH": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 14851.9498,
+  "snap": {
+   "pool": "9d3pdVJGPc21YLJN1qzLyHNHWwcVrMPRS7xW51aYdQhH",
+   "token": "9CLsvpcya5euWcCfZWn4cSLvRSq95xY4a7WnU3aKRAqx",
+   "name": "LiveWar / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T07:22:57Z",
+   "price": 0.0003189923038595887,
+   "liq": 14851.9498,
+   "fdv": 312017.717112018,
+   "vol_m5": 11537.9375058264,
+   "vol_h1": 37594.3544309757,
+   "pc_m5": 4.209,
+   "pc_h1": 50.378,
+   "buys_m5": 478,
+   "sells_m5": 96,
+   "buyers_m5": 415,
+   "sellers_m5": 37,
+   "buyers_h1": 1223,
+   "sellers_h1": 45
+  }
+ },
+ "7Gr3cPmGkcS31NtLwJSReHq7n85LPuXPrUAdM2ewRxcr": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 4349.1803,
+  "snap": {
+   "pool": "7Gr3cPmGkcS31NtLwJSReHq7n85LPuXPrUAdM2ewRxcr",
+   "token": "9VoA4ugybCwT8S4vSxz3Sb5ioC3KijvapzdDxU1Kpump",
+   "name": "Normie / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T04:57:16Z",
+   "price": 6.008596296117898e-06,
+   "liq": 4349.1803,
+   "fdv": 6539.73711,
+   "vol_m5": 76.5013692485,
+   "vol_h1": 19738.6326294857,
+   "pc_m5": -0.501,
+   "pc_h1": -22.875,
+   "buys_m5": 7,
+   "sells_m5": 9,
+   "buyers_m5": 6,
+   "sellers_m5": 8,
+   "buyers_h1": 185,
+   "sellers_h1": 218
+  }
+ },
+ "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 25140.4624,
+  "snap": {
+   "pool": "C6bwL3MYWF9DycAu9djovrhRHJZhC9LeXeqEPyTd2b84",
+   "token": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+   "name": "LM / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-01T17:51:24Z",
+   "price": 0.00011890600705823045,
+   "liq": 25140.4624,
+   "fdv": 117267.58936066,
+   "vol_m5": 1771.9934010029,
+   "vol_h1": 25646.6405575601,
+   "pc_m5": 2.463,
+   "pc_h1": -3.585,
+   "buys_m5": 46,
+   "sells_m5": 42,
+   "buyers_m5": 22,
+   "sellers_m5": 36,
+   "buyers_h1": 258,
+   "sellers_h1": 436
+  }
+ },
+ "8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "waiting",
+  "reason": null,
+  "liq_max": 45619.8626,
+  "snap": {
+   "pool": "8LPkFAguPRxsu4JnnzN7HZsJmEFHBgug9DJe9sN4tUF9",
+   "token": "4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump",
+   "name": "LiveWar / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-02T01:15:56Z",
+   "price": 0.0004192143733320063,
+   "liq": 45619.8626,
+   "fdv": 410581.148999999,
+   "vol_m5": 4664.5181160927,
+   "vol_h1": 138114.951774575,
+   "pc_m5": -3.675,
+   "pc_h1": 3.276,
+   "buys_m5": 94,
+   "sells_m5": 90,
+   "buyers_m5": 63,
+   "sellers_m5": 46,
+   "buyers_h1": 728,
+   "sellers_h1": 674
+  }
+ },
+ "aWgvZtes3jb1UrP51Mm4yuE5GfBuN2XuPVanwe3xLEc": {
+  "first_seen": "2027-01-02T01:40:53.438992-06:00",
+  "status": "killed",
+  "reason": "never met liquidity/volume",
+  "liq_max": 12799.548,
+  "snap": {
+   "pool": "aWgvZtes3jb1UrP51Mm4yuE5GfBuN2XuPVanwe3xLEc",
+   "token": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
+   "name": "WAR / SOL",
+   "dex": "pumpswap",
+   "created": "2027-01-01T22:52:41Z",
+   "price": 3.403033763028902e-05,
+   "liq": 12799.548,
+   "fdv": 33338.8512854019,
+   "vol_m5": 239.6870250532,
+   "vol_h1": 6949.9279947583,
+   "pc_m5": 0.601,
+   "pc_h1": 5.033,
+   "buys_m5": 8,
+   "sells_m5": 17,
+   "buyers_m5": 5,
+   "sellers_m5": 10,
+   "buyers_h1": 95,
+   "sellers_h1": 136
+  }
+ }
+}

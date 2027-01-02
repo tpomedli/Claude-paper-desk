@@ -1,0 +1,136 @@
+[
+ {
+  "ts": "2027-01-02T01:40:53.438992-06:00",
+  "pool": "4DNxSi3haDsmmE2YawtVmPPfg1ywqFLbfYf6ATWYnNBR",
+  "token": "6GTSP3uTxbjsZN7KgFhmA3WnoGgxSMuMzYDeegeYRxLe",
+  "name": "CHUNKYBOY / SOL",
+  "price": 0.00030519304412533635,
+  "liq": 26896.8162,
+  "vol_h1": 533687.268484314,
+  "score": 75,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 1.0,
+   "gt_score": 53.090909090909086
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$26,897 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "26m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-02T01:40:53.438992-06:00",
+  "pool": "Go5XRXpY2JsgQhW4hERv55NkTigPDqsJTBuGuomyAinp",
+  "token": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+  "name": "Willow / SOL",
+  "price": 0.00029304075928913265,
+  "liq": 36933.0563,
+  "vol_h1": 259426.618990429,
+  "score": 100,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 69.35064935064935
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "23.0%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$36,933 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "234m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ }
+]
