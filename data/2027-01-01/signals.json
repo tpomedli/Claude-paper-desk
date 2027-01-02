@@ -2008,5 +2008,72 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-02T04:10:53.438923-06:00",
+  "pool": "FmHWUmtumdbK6Ds4Z1R1QX4vwV866AL5Fc85EfduxyPk",
+  "token": "B8765AoPXLrEPj6XMdE4uwbMyuobRaFtS5QWrHCpump",
+  "name": "NBC / SOL",
+  "price": 0.11734251371078795,
+  "liq": 231947.3231,
+  "vol_h1": 123748.531481027,
+  "score": 100,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.01,
+   "gt_score": 79.40454545454546
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    true,
+    "1.1%"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$231,947 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "47m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
