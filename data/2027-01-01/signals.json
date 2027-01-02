@@ -2075,5 +2075,72 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-02T04:25:53.437572-06:00",
+  "pool": "6KWasMkkTbBdHjF4AXCrsP9w5RvN7Bpp7gjXkYNgjFxk",
+  "token": "EWgNrE3jP2N54RzgPz8BkzT6CnUgtHbYwpfqazTLqRQg",
+  "name": "MONSTEAD / SOL",
+  "price": 1.4866215577087317e-05,
+  "liq": 25922.9543,
+  "vol_h1": 149753.482976668,
+  "score": 96,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.14,
+   "gt_score": 42.701298701298704
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$25,923 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "19m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
