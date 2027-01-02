@@ -2142,5 +2142,139 @@
     "n/a (free data)"
    ]
   ]
+ },
+ {
+  "ts": "2027-01-02T04:40:53.448118-06:00",
+  "pool": "5ZA6VmjGSsJuFSXCwdWzwUZqB9KPrkhk4svMMg5N3Ckr",
+  "token": "HRANP1rDREMEGJwwL9mqF7Dd851ACx8bEafjgFT9kuBk",
+  "name": "WW3 NEWS / SOL",
+  "price": 3.9058523895973004e-07,
+  "liq": 18758.9385,
+  "vol_h1": 260305.944480845,
+  "score": 100,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.0,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$18,759 (-0% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "13m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
+ },
+ {
+  "ts": "2027-01-02T04:40:53.448118-06:00",
+  "pool": "CJpPYBUJ4WkHR9RMzk6nEPu52ErphmRjSm1hyuHKo9ao",
+  "token": "9SH3QSCvQaEt7qKUyMT3UZw6K3GmXyRLzUxKkvrBQKWp",
+  "name": "MATRIX / SOL",
+  "price": 1.1596262166993917e-05,
+  "liq": 15274.4095,
+  "vol_h1": 147824.350654995,
+  "score": 87,
+  "parts": {
+   "alive": 1.0,
+   "organic": 1.0,
+   "flush": 1.0,
+   "chase": 0.53,
+   "gt_score": 59.584415584415574
+  },
+  "layers": [
+   [
+    1,
+    "Authorities",
+    true,
+    "Revoked"
+   ],
+   [
+    2,
+    "Dev wallet",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    3,
+    "Dev history",
+    null,
+    "n/a (free data)"
+   ],
+   [
+    4,
+    "Top 10",
+    null,
+    "no data"
+   ],
+   [
+    5,
+    "Liquidity",
+    true,
+    "$15,274 (-14% vs peak)"
+   ],
+   [
+    6,
+    "Pool age",
+    true,
+    "20m"
+   ],
+   [
+    7,
+    "Honeypot",
+    null,
+    "unknown"
+   ],
+   [
+    8,
+    "Delegations",
+    null,
+    "n/a (free data)"
+   ]
+  ]
  }
 ]
